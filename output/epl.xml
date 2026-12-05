@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261204144345 +0000" generator-info-name="epgxmltv-epl/1.0" generator-info-url="https://github.com/philipsaad/epgxmltv">
+<tv date="20261205153204 +0000" generator-info-name="epgxmltv-epl/1.0" generator-info-url="https://github.com/philipsaad/epgxmltv">
   <channel id="EPL-Bournemouth.gb">
     <display-name>AFC Bournemouth</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/349.png" />
@@ -80,370 +80,10 @@
     <display-name>Tottenham Hotspur</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/367.png" />
   </channel>
-  <programme start="20261205123000 +0000" stop="20261205144000 +0000" channel="EPL-Liverpool.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Liverpool vs Chelsea</sub-title>
-    <desc lang="en">Stamford Bridge plays host to a high-stakes clash as Chelsea welcomes Liverpool for a fierce Premier League battle between two members of the English elite. As Liverpool navigates swirling transfer headlines surrounding captain Virgil van Dijk, Chelsea looks to harness home advantage and ignite their campaign against formidable rivals.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Liverpool</keyword>
-    <keyword lang="en">Chelsea</keyword>
-    <keyword lang="en">Stamford Bridge</keyword>
-    <keyword lang="en">London</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>5/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261205123000 +0000" stop="20261205144000 +0000" channel="EPL-Chelsea.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Liverpool vs Chelsea</sub-title>
-    <desc lang="en">Stamford Bridge plays host to a high-stakes clash as Chelsea welcomes Liverpool for a fierce Premier League battle between two members of the English elite. As Liverpool navigates swirling transfer headlines surrounding captain Virgil van Dijk, Chelsea looks to harness home advantage and ignite their campaign against formidable rivals.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Liverpool</keyword>
-    <keyword lang="en">Chelsea</keyword>
-    <keyword lang="en">Stamford Bridge</keyword>
-    <keyword lang="en">London</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>5/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261205150000 +0000" stop="20261205171000 +0000" channel="EPL-HullCity.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Hull City vs AFC Bournemouth</sub-title>
-    <desc lang="en">Hull City arrives at Vitality Stadium boasting red-hot goalscoring form behind Oli McBurnie to test an impressive AFC Bournemouth side in a high-stakes Premier League showdown on the south coast.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Hull City</keyword>
-    <keyword lang="en">AFC Bournemouth</keyword>
-    <keyword lang="en">Vitality Stadium</keyword>
-    <keyword lang="en">Bournemouth</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261205150000 +0000" stop="20261205171000 +0000" channel="EPL-Bournemouth.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Hull City vs AFC Bournemouth</sub-title>
-    <desc lang="en">Hull City arrives at Vitality Stadium boasting red-hot goalscoring form behind Oli McBurnie to test an impressive AFC Bournemouth side in a high-stakes Premier League showdown on the south coast.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Hull City</keyword>
-    <keyword lang="en">AFC Bournemouth</keyword>
-    <keyword lang="en">Vitality Stadium</keyword>
-    <keyword lang="en">Bournemouth</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261205150000 +0000" stop="20261205171000 +0000" channel="EPL-CrystalPalace.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Crystal Palace vs Aston Villa</sub-title>
-    <desc lang="en">Fueled by the historic heroics of record-breaker Brian Madjo under Unai Emery, Aston Villa returns to Villa Park looking to outpace a struggling Crystal Palace side desperate to reverse their dismal campaign.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Crystal Palace</keyword>
-    <keyword lang="en">Aston Villa</keyword>
-    <keyword lang="en">Villa Park</keyword>
-    <keyword lang="en">Birmingham</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261205150000 +0000" stop="20261205171000 +0000" channel="EPL-AstonVilla.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Crystal Palace vs Aston Villa</sub-title>
-    <desc lang="en">Fueled by the historic heroics of record-breaker Brian Madjo under Unai Emery, Aston Villa returns to Villa Park looking to outpace a struggling Crystal Palace side desperate to reverse their dismal campaign.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Crystal Palace</keyword>
-    <keyword lang="en">Aston Villa</keyword>
-    <keyword lang="en">Villa Park</keyword>
-    <keyword lang="en">Birmingham</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261205150000 +0000" stop="20261205171000 +0000" channel="EPL-IpswichTown.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Ipswich Town vs Leeds United</sub-title>
-    <desc lang="en">Manager Daniel Farke handles fresh off-pitch turbulence as Leeds United host Ipswich Town at Elland Road, with the home side looking to channel their strong league form past a struggling visiting squad.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Ipswich Town</keyword>
-    <keyword lang="en">Leeds United</keyword>
-    <keyword lang="en">Elland Road</keyword>
-    <keyword lang="en">Leeds</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261205150000 +0000" stop="20261205171000 +0000" channel="EPL-LeedsUnited.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Ipswich Town vs Leeds United</sub-title>
-    <desc lang="en">Manager Daniel Farke handles fresh off-pitch turbulence as Leeds United host Ipswich Town at Elland Road, with the home side looking to channel their strong league form past a struggling visiting squad.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Ipswich Town</keyword>
-    <keyword lang="en">Leeds United</keyword>
-    <keyword lang="en">Elland Road</keyword>
-    <keyword lang="en">Leeds</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261205150000 +0000" stop="20261205171000 +0000" channel="EPL-CoventryCity.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Coventry City vs Manchester United</sub-title>
-    <desc lang="en">Battling desperate relegation fears in the Premier League, Manchester United desperately seeks a spark as Coventry City arrives at Old Trafford. With crucial January transfer plans looming to salvage their dismal campaign, every match becomes a high-stakes fight for survival.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Coventry City</keyword>
-    <keyword lang="en">Manchester United</keyword>
-    <keyword lang="en">Old Trafford</keyword>
-    <keyword lang="en">Manchester</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>4/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261205150000 +0000" stop="20261205171000 +0000" channel="EPL-ManchesterUnited.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Coventry City vs Manchester United</sub-title>
-    <desc lang="en">Battling desperate relegation fears in the Premier League, Manchester United desperately seeks a spark as Coventry City arrives at Old Trafford. With crucial January transfer plans looming to salvage their dismal campaign, every match becomes a high-stakes fight for survival.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Coventry City</keyword>
-    <keyword lang="en">Manchester United</keyword>
-    <keyword lang="en">Old Trafford</keyword>
-    <keyword lang="en">Manchester</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>4/5</value>
-    </star-rating>
-  </programme>
   <programme start="20261205173000 +0000" stop="20261205194000 +0000" channel="EPL-Brighton.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Brighton &amp; Hove Albion vs Nottingham Forest</sub-title>
-    <desc lang="en">Fresh off launching an official refereeing complaint, Nottingham Forest seek a vital home spark at The City Ground as they host a formidable Brighton &amp; Hove Albion side managed by Fabian Hürzeler. Expect high-stakes Premier League drama as both clubs look to rise above recent officiating controversies and tactical debates.</desc>
+    <desc lang="en">Brighton &amp; Hove Albion travel to The City Ground to face Nottingham Forest looking to build on their strong league campaign, while the home side seeks a vital victory to turn around a difficult season.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -479,7 +119,7 @@
   <programme start="20261205173000 +0000" stop="20261205194000 +0000" channel="EPL-NottinghamForest.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Brighton &amp; Hove Albion vs Nottingham Forest</sub-title>
-    <desc lang="en">Fresh off launching an official refereeing complaint, Nottingham Forest seek a vital home spark at The City Ground as they host a formidable Brighton &amp; Hove Albion side managed by Fabian Hürzeler. Expect high-stakes Premier League drama as both clubs look to rise above recent officiating controversies and tactical debates.</desc>
+    <desc lang="en">Brighton &amp; Hove Albion travel to The City Ground to face Nottingham Forest looking to build on their strong league campaign, while the home side seeks a vital victory to turn around a difficult season.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -515,7 +155,7 @@
   <programme start="20261205200000 +0000" stop="20261205221000 +0000" channel="EPL-ManchesterCity.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Manchester City vs Brentford</sub-title>
-    <desc lang="en">Brentford returns to the Gtech Community Stadium looking to defend home turf against Manchester City. Enzo Maresca brings his squad to West London amid intense VAR scrutiny following a controversial draw against Arsenal, setting the stage for a high-stakes Premier League showdown.</desc>
+    <desc lang="en">Enzo Maresca brings Manchester City to the Gtech Community Stadium to face Brentford as the visitors look to channel their VAR frustrations into a statement victory. Erling Haaland leads the visiting attack against a formidable Brentford side looking to protect their impressive home campaign.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -551,7 +191,7 @@
   <programme start="20261205200000 +0000" stop="20261205221000 +0000" channel="EPL-Brentford.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Manchester City vs Brentford</sub-title>
-    <desc lang="en">Brentford returns to the Gtech Community Stadium looking to defend home turf against Manchester City. Enzo Maresca brings his squad to West London amid intense VAR scrutiny following a controversial draw against Arsenal, setting the stage for a high-stakes Premier League showdown.</desc>
+    <desc lang="en">Enzo Maresca brings Manchester City to the Gtech Community Stadium to face Brentford as the visitors look to channel their VAR frustrations into a statement victory. Erling Haaland leads the visiting attack against a formidable Brentford side looking to protect their impressive home campaign.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -587,7 +227,7 @@
   <programme start="20261206140000 +0000" stop="20261206161000 +0000" channel="EPL-Fulham.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Fulham vs Everton</sub-title>
-    <desc lang="en">Everton welcomes Fulham to Hill Dickinson Stadium as both sides look to ignite their Premier League campaigns and climb the table. Fulham arrives looking to build sharpness after battling to a recent draw, while Everton aims to capitalize on home turf in this high-stakes clash.</desc>
+    <desc lang="en">Everton welcomes Fulham to Hill Dickinson Stadium as both Premier League sides look to turn hard work into vital three-point victories. Everton aims to build momentum from their 4-5-4 campaign, while Fulham arrives eager to sharpen their attack after a recent frustrating draw.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -623,7 +263,7 @@
   <programme start="20261206140000 +0000" stop="20261206161000 +0000" channel="EPL-Everton.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Fulham vs Everton</sub-title>
-    <desc lang="en">Everton welcomes Fulham to Hill Dickinson Stadium as both sides look to ignite their Premier League campaigns and climb the table. Fulham arrives looking to build sharpness after battling to a recent draw, while Everton aims to capitalize on home turf in this high-stakes clash.</desc>
+    <desc lang="en">Everton welcomes Fulham to Hill Dickinson Stadium as both Premier League sides look to turn hard work into vital three-point victories. Everton aims to build momentum from their 4-5-4 campaign, while Fulham arrives eager to sharpen their attack after a recent frustrating draw.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -659,7 +299,7 @@
   <programme start="20261206140000 +0000" stop="20261206161000 +0000" channel="EPL-Sunderland.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Sunderland vs Newcastle United</sub-title>
-    <desc lang="en">St. James' Park hosts a fierce Tyne-Wear derby as Newcastle United looks to build on recent momentum against a struggling Sunderland side still smarting from controversial officiating. Expect high-octane drama and a raiders-and-defenders battle on Tyneside as both clubs chase crucial Premier League points.</desc>
+    <desc lang="en">Fueled by passionate local warnings at the petrol station, Newcastle United manager Mattias Jaissle prepares his squad for the fierce intensity of the Tyne-Wear derby. Sunderland travel to St. James' Park looking to shock their bitter rivals and reverse a difficult Premier League campaign.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -695,7 +335,7 @@
   <programme start="20261206140000 +0000" stop="20261206161000 +0000" channel="EPL-NewcastleUnited.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Sunderland vs Newcastle United</sub-title>
-    <desc lang="en">St. James' Park hosts a fierce Tyne-Wear derby as Newcastle United looks to build on recent momentum against a struggling Sunderland side still smarting from controversial officiating. Expect high-octane drama and a raiders-and-defenders battle on Tyneside as both clubs chase crucial Premier League points.</desc>
+    <desc lang="en">Fueled by passionate local warnings at the petrol station, Newcastle United manager Mattias Jaissle prepares his squad for the fierce intensity of the Tyne-Wear derby. Sunderland travel to St. James' Park looking to shock their bitter rivals and reverse a difficult Premier League campaign.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -731,7 +371,7 @@
   <programme start="20261206163000 +0000" stop="20261206184000 +0000" channel="EPL-Arsenal.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Arsenal vs Tottenham Hotspur</sub-title>
-    <desc lang="en">Fierce north London rivals collide at Tottenham Hotspur Stadium as a resurgent Tottenham Hotspur welcomes high-flying Arsenal, boosted by the anticipated return of James Maddison. As the traditional Big Six powerhouse battles for crucial Premier League supremacy, expect high-octane drama and intense tactical warfare.</desc>
+    <desc lang="en">Frustrated by a recent stalemate slump, Arsenal manager Mikel Arteta desperately needs a victory as the Gunners cross town for a fierce North London Derby against Tottenham Hotspur, who receive a massive boost with James Maddison returning to the lineup at Tottenham Hotspur Stadium.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -767,7 +407,7 @@
   <programme start="20261206163000 +0000" stop="20261206184000 +0000" channel="EPL-TottenhamHotspur.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Arsenal vs Tottenham Hotspur</sub-title>
-    <desc lang="en">Fierce north London rivals collide at Tottenham Hotspur Stadium as a resurgent Tottenham Hotspur welcomes high-flying Arsenal, boosted by the anticipated return of James Maddison. As the traditional Big Six powerhouse battles for crucial Premier League supremacy, expect high-octane drama and intense tactical warfare.</desc>
+    <desc lang="en">Frustrated by a recent stalemate slump, Arsenal manager Mikel Arteta desperately needs a victory as the Gunners cross town for a fierce North London Derby against Tottenham Hotspur, who receive a massive boost with James Maddison returning to the lineup at Tottenham Hotspur Stadium.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -803,7 +443,7 @@
   <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-Brentford.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Brentford vs Fulham</sub-title>
-    <desc lang="en">Craven Cottage plays host to a high-stakes Premier League showdown as Fulham looks to build momentum following a hard-fought draw against Tottenham, while Brentford arrives searching for a vital statement away victory.</desc>
+    <desc lang="en">Craven Cottage plays host to a high-stakes London derby as Fulham looks to spark a climb up the table against a formidable Brentford side. With the visitors enjoying a stellar run of form this season, expect a fierce battle for local bragging rights along the banks of the Thames.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -839,7 +479,7 @@
   <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-Fulham.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Brentford vs Fulham</sub-title>
-    <desc lang="en">Craven Cottage plays host to a high-stakes Premier League showdown as Fulham looks to build momentum following a hard-fought draw against Tottenham, while Brentford arrives searching for a vital statement away victory.</desc>
+    <desc lang="en">Craven Cottage plays host to a high-stakes London derby as Fulham looks to spark a climb up the table against a formidable Brentford side. With the visitors enjoying a stellar run of form this season, expect a fierce battle for local bragging rights along the banks of the Thames.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -875,7 +515,7 @@
   <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-NewcastleUnited.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Newcastle United vs Ipswich Town</sub-title>
-    <desc lang="en">Ipswich Town returns to Portman Road seeking a vital Premier League breakthrough, but standing in their way is a surging Newcastle United side eager to exploit their hosts' defensive frailties. Expect a high-intensity battle as both clubs chase crucial three points to alter their fortunes.</desc>
+    <desc lang="en">Boosted by fresh contract news for captain Dan Burn, Newcastle United travel to Portman Road to take on Ipswich Town in a high-stakes Premier League showdown. Can Ipswich Town defend their turf against a formidable Newcastle United side looking to climb the standings?</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -911,7 +551,7 @@
   <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-IpswichTown.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Newcastle United vs Ipswich Town</sub-title>
-    <desc lang="en">Ipswich Town returns to Portman Road seeking a vital Premier League breakthrough, but standing in their way is a surging Newcastle United side eager to exploit their hosts' defensive frailties. Expect a high-intensity battle as both clubs chase crucial three points to alter their fortunes.</desc>
+    <desc lang="en">Boosted by fresh contract news for captain Dan Burn, Newcastle United travel to Portman Road to take on Ipswich Town in a high-stakes Premier League showdown. Can Ipswich Town defend their turf against a formidable Newcastle United side looking to climb the standings?</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -947,7 +587,7 @@
   <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-LeedsUnited.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Leeds United vs Liverpool</sub-title>
-    <desc lang="en">Anfield plays host as Liverpool defends its turf against Leeds United in a high-stakes Premier League clash. With captain Virgil van Dijk facing ongoing contract speculation, the hosts look to maintain their stellar form against a relentless Leeds United side.</desc>
+    <desc lang="en">Stung by a bruising defeat and looking to bounce back from discipline issues, Liverpool returns to Anfield to host Leeds United in a high-stakes Premier League showdown. Can the hosts steady their campaign against a resilient Leeds United side eager to exploit any lingering vulnerabilities?</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -983,7 +623,7 @@
   <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-Liverpool.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Leeds United vs Liverpool</sub-title>
-    <desc lang="en">Anfield plays host as Liverpool defends its turf against Leeds United in a high-stakes Premier League clash. With captain Virgil van Dijk facing ongoing contract speculation, the hosts look to maintain their stellar form against a relentless Leeds United side.</desc>
+    <desc lang="en">Stung by a bruising defeat and looking to bounce back from discipline issues, Liverpool returns to Anfield to host Leeds United in a high-stakes Premier League showdown. Can the hosts steady their campaign against a resilient Leeds United side eager to exploit any lingering vulnerabilities?</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1019,7 +659,7 @@
   <programme start="20261212173000 +0000" stop="20261212194000 +0000" channel="EPL-Chelsea.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Chelsea vs Manchester City</sub-title>
-    <desc lang="en">Sparks fly at the Etihad Stadium as Premier League heavyweights Manchester City and Chelsea collide in a high-stakes battle between traditional giants. Manchester City looks to channel the fierce competitive fire of recent VAR controversies against Chelsea as both powerhouse squads chase vital league points.</desc>
+    <desc lang="en">Riding high from a statement victory under Xabi Alonso, Chelsea travel to the Etihad Stadium to face Manchester City in a high-stakes clash between two of English footballs traditional heavyweights.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1055,7 +695,7 @@
   <programme start="20261212173000 +0000" stop="20261212194000 +0000" channel="EPL-ManchesterCity.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Chelsea vs Manchester City</sub-title>
-    <desc lang="en">Sparks fly at the Etihad Stadium as Premier League heavyweights Manchester City and Chelsea collide in a high-stakes battle between traditional giants. Manchester City looks to channel the fierce competitive fire of recent VAR controversies against Chelsea as both powerhouse squads chase vital league points.</desc>
+    <desc lang="en">Riding high from a statement victory under Xabi Alonso, Chelsea travel to the Etihad Stadium to face Manchester City in a high-stakes clash between two of English footballs traditional heavyweights.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1091,7 +731,7 @@
   <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-Bournemouth.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">AFC Bournemouth vs Arsenal</sub-title>
-    <desc lang="en">Arsenal return to Emirates Stadium to host AFC Bournemouth, looking to build momentum following a fiery recent clash involving Manchester City. With both sides enjoying strong campaigns near the top of the Premier League table, expect a high-stakes tactical battle in north London.</desc>
+    <desc lang="en">Frustrated by a recent stalemate slump, Arsenal return to the Emirates Stadium looking to reignite their title ambitions against a high-flying AFC Bournemouth side. Mikel Arteta and his squad face a stern Premier League test against an impressive visiting team determined to shock North London.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1127,7 +767,7 @@
   <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-Arsenal.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">AFC Bournemouth vs Arsenal</sub-title>
-    <desc lang="en">Arsenal return to Emirates Stadium to host AFC Bournemouth, looking to build momentum following a fiery recent clash involving Manchester City. With both sides enjoying strong campaigns near the top of the Premier League table, expect a high-stakes tactical battle in north London.</desc>
+    <desc lang="en">Frustrated by a recent stalemate slump, Arsenal return to the Emirates Stadium looking to reignite their title ambitions against a high-flying AFC Bournemouth side. Mikel Arteta and his squad face a stern Premier League test against an impressive visiting team determined to shock North London.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1163,7 +803,7 @@
   <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-Everton.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Everton vs Brighton &amp; Hove Albion</sub-title>
-    <desc lang="en">Brighton &amp; Hove Albion manager Fabian Hürzeler demands answers over handball controversies as his side returns to the American Express Stadium to lock horns with a resilient Everton squad. Expect a fierce tactical battle on the south coast as both clubs chase crucial Premier League points.</desc>
+    <desc lang="en">Brighton &amp; Hove Albion manager Fabian Hürzeler seeks clarity on the pitch as his high-running squad prepares for a fierce Premier League battle against Everton at the American Express Stadium.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1199,7 +839,7 @@
   <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-Brighton.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Everton vs Brighton &amp; Hove Albion</sub-title>
-    <desc lang="en">Brighton &amp; Hove Albion manager Fabian Hürzeler demands answers over handball controversies as his side returns to the American Express Stadium to lock horns with a resilient Everton squad. Expect a fierce tactical battle on the south coast as both clubs chase crucial Premier League points.</desc>
+    <desc lang="en">Brighton &amp; Hove Albion manager Fabian Hürzeler seeks clarity on the pitch as his high-running squad prepares for a fierce Premier League battle against Everton at the American Express Stadium.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1235,7 +875,7 @@
   <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-NottinghamForest.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Nottingham Forest vs Sunderland</sub-title>
-    <desc lang="en">Fuming over recent refereeing injustices, Sunderland and Nottingham Forest clash at the Stadium of Light desperate to ignite their seasons. Both sides look to channel their officiating grievances into a vital Premier League victory as the pressure mounts.</desc>
+    <desc lang="en">Sunderland look to bounce back at the Stadium of Light after refereeing controversy against Liverpool as they host Nottingham Forest in a crucial Premier League battle.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1271,7 +911,7 @@
   <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-Sunderland.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Nottingham Forest vs Sunderland</sub-title>
-    <desc lang="en">Fuming over recent refereeing injustices, Sunderland and Nottingham Forest clash at the Stadium of Light desperate to ignite their seasons. Both sides look to channel their officiating grievances into a vital Premier League victory as the pressure mounts.</desc>
+    <desc lang="en">Sunderland look to bounce back at the Stadium of Light after refereeing controversy against Liverpool as they host Nottingham Forest in a crucial Premier League battle.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1307,7 +947,7 @@
   <programme start="20261213163000 +0000" stop="20261213184000 +0000" channel="EPL-AstonVilla.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Aston Villa vs Coventry City</sub-title>
-    <desc lang="en">Aston Villa manager Unai Emery brings his high-flying side to Coventry Building Society Arena to face Coventry City, fresh off a record-breaking performance from young star Brian Madjo. Will Aston Villa maintain their momentum, or can Coventry City harness home advantage to shock their rivals and reverse their struggles?</desc>
+    <desc lang="en">High-stakes Premier League action unfolds at the Coventry Building Society Arena as Coventry City welcomes Aston Villa to town. Coventry City looks to capitalize on their opponent's recent distractions and climb the table against a resilient Aston Villa side eager to make a statement on the road.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1343,7 +983,7 @@
   <programme start="20261213163000 +0000" stop="20261213184000 +0000" channel="EPL-CoventryCity.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Aston Villa vs Coventry City</sub-title>
-    <desc lang="en">Aston Villa manager Unai Emery brings his high-flying side to Coventry Building Society Arena to face Coventry City, fresh off a record-breaking performance from young star Brian Madjo. Will Aston Villa maintain their momentum, or can Coventry City harness home advantage to shock their rivals and reverse their struggles?</desc>
+    <desc lang="en">High-stakes Premier League action unfolds at the Coventry Building Society Arena as Coventry City welcomes Aston Villa to town. Coventry City looks to capitalize on their opponent's recent distractions and climb the table against a resilient Aston Villa side eager to make a statement on the road.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1379,7 +1019,7 @@
   <programme start="20261213190000 +0000" stop="20261213211000 +0000" channel="EPL-ManchesterUnited.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Manchester United vs Crystal Palace</sub-title>
-    <desc lang="en">Desperate to escape an unthinkable relegation battle, Manchester United travels to Selhurst Park to face Crystal Palace in a crucial Premier League showdown. Both struggling sides desperately need a spark to reverse their dismal campaigns and ignite their seasons.</desc>
+    <desc lang="en">Premier League. Manchester United (1-5-7) visit Crystal Palace (2-1-10) at Selhurst Park in London.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1415,7 +1055,7 @@
   <programme start="20261213190000 +0000" stop="20261213211000 +0000" channel="EPL-CrystalPalace.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Manchester United vs Crystal Palace</sub-title>
-    <desc lang="en">Desperate to escape an unthinkable relegation battle, Manchester United travels to Selhurst Park to face Crystal Palace in a crucial Premier League showdown. Both struggling sides desperately need a spark to reverse their dismal campaigns and ignite their seasons.</desc>
+    <desc lang="en">Premier League. Manchester United (1-5-7) visit Crystal Palace (2-1-10) at Selhurst Park in London.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1451,7 +1091,7 @@
   <programme start="20261214200000 +0000" stop="20261214221000 +0000" channel="EPL-TottenhamHotspur.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Tottenham Hotspur vs Hull City</sub-title>
-    <desc lang="en">Hull City ride the incredible momentum of their star forward into a high-stakes Premier League showdown at The MKM Stadium against Tottenham Hotspur.</desc>
+    <desc lang="en">Hull City looks to lean on red-hot form from Oli McBurnie at The MKM Stadium as they clash with a Tottenham Hotspur side eager to climb the Premier League table.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1487,7 +1127,7 @@
   <programme start="20261214200000 +0000" stop="20261214221000 +0000" channel="EPL-HullCity.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Tottenham Hotspur vs Hull City</sub-title>
-    <desc lang="en">Hull City ride the incredible momentum of their star forward into a high-stakes Premier League showdown at The MKM Stadium against Tottenham Hotspur.</desc>
+    <desc lang="en">Hull City looks to lean on red-hot form from Oli McBurnie at The MKM Stadium as they clash with a Tottenham Hotspur side eager to climb the Premier League table.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1500,6 +1140,294 @@
     <keyword lang="en">Hull City</keyword>
     <keyword lang="en">The MKM Stadium</keyword>
     <keyword lang="en">Hull</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219123000 +0000" stop="20261219144000 +0000" channel="EPL-NewcastleUnited.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Newcastle United vs Brentford</sub-title>
+    <desc lang="en">Fresh off committing his long-term future to the club, Dan Burn leads Newcastle United into a high-stakes Premier League clash at Brentford as they battle to climb above a resilient Brentford side at the Gtech Community Stadium.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Newcastle United</keyword>
+    <keyword lang="en">Brentford</keyword>
+    <keyword lang="en">Gtech Community Stadium</keyword>
+    <keyword lang="en">Brentford</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219123000 +0000" stop="20261219144000 +0000" channel="EPL-Brentford.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Newcastle United vs Brentford</sub-title>
+    <desc lang="en">Fresh off committing his long-term future to the club, Dan Burn leads Newcastle United into a high-stakes Premier League clash at Brentford as they battle to climb above a resilient Brentford side at the Gtech Community Stadium.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Newcastle United</keyword>
+    <keyword lang="en">Brentford</keyword>
+    <keyword lang="en">Gtech Community Stadium</keyword>
+    <keyword lang="en">Brentford</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219171000 +0000" channel="EPL-CoventryCity.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Coventry City vs AFC Bournemouth</sub-title>
+    <desc lang="en">AFC Bournemouth looks to capitalize on home turf at Vitality Stadium against a resilient Coventry City side. With both clubs navigating contrasting fortunes in the Premier League, expect a fierce battle on the south coast as crucial points hang in the balance.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Coventry City</keyword>
+    <keyword lang="en">AFC Bournemouth</keyword>
+    <keyword lang="en">Vitality Stadium</keyword>
+    <keyword lang="en">Bournemouth</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219171000 +0000" channel="EPL-Bournemouth.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Coventry City vs AFC Bournemouth</sub-title>
+    <desc lang="en">AFC Bournemouth looks to capitalize on home turf at Vitality Stadium against a resilient Coventry City side. With both clubs navigating contrasting fortunes in the Premier League, expect a fierce battle on the south coast as crucial points hang in the balance.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Coventry City</keyword>
+    <keyword lang="en">AFC Bournemouth</keyword>
+    <keyword lang="en">Vitality Stadium</keyword>
+    <keyword lang="en">Bournemouth</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219171000 +0000" channel="EPL-Fulham.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Fulham vs Leeds United</sub-title>
+    <desc lang="en">Leeds United welcomes Fulham to Elland Road for a crucial Premier League clash as the home side looks to build on a solid start to the campaign against a visiting Fulham squad eager to turn draws into wins.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Fulham</keyword>
+    <keyword lang="en">Leeds United</keyword>
+    <keyword lang="en">Elland Road</keyword>
+    <keyword lang="en">Leeds</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219171000 +0000" channel="EPL-LeedsUnited.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Fulham vs Leeds United</sub-title>
+    <desc lang="en">Leeds United welcomes Fulham to Elland Road for a crucial Premier League clash as the home side looks to build on a solid start to the campaign against a visiting Fulham squad eager to turn draws into wins.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Fulham</keyword>
+    <keyword lang="en">Leeds United</keyword>
+    <keyword lang="en">Elland Road</keyword>
+    <keyword lang="en">Leeds</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219171000 +0000" channel="EPL-HullCity.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Hull City vs Manchester City</sub-title>
+    <desc lang="en">Fresh from controversial VAR fallout demanding referee audio transparency, Manchester City seeks to channel that frustration at the Etihad Stadium. Standing in their way is a resilient Hull City side boasting red-hot goalscoring form, setting the stage for a high-stakes Premier League showdown.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Hull City</keyword>
+    <keyword lang="en">Manchester City</keyword>
+    <keyword lang="en">Etihad Stadium</keyword>
+    <keyword lang="en">Manchester</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219171000 +0000" channel="EPL-ManchesterCity.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Hull City vs Manchester City</sub-title>
+    <desc lang="en">Fresh from controversial VAR fallout demanding referee audio transparency, Manchester City seeks to channel that frustration at the Etihad Stadium. Standing in their way is a resilient Hull City side boasting red-hot goalscoring form, setting the stage for a high-stakes Premier League showdown.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Hull City</keyword>
+    <keyword lang="en">Manchester City</keyword>
+    <keyword lang="en">Etihad Stadium</keyword>
+    <keyword lang="en">Manchester</keyword>
     <language>English</language>
     <length units="minutes">130</length>
     <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
