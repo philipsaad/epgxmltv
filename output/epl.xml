@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261210222142 +0000" generator-info-name="epgxmltv-epl/1.0" generator-info-url="https://github.com/philipsaad/epgxmltv">
+<tv date="20261211231052 +0000" generator-info-name="epgxmltv-epl/1.0" generator-info-url="https://github.com/philipsaad/epgxmltv">
   <channel id="EPL-Bournemouth.gb">
     <display-name>AFC Bournemouth</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/349.png" />
@@ -83,7 +83,7 @@
   <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-Brentford.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Brentford vs Fulham</sub-title>
-    <desc lang="en">Fulham return to Craven Cottage seeking a vital spark after dramatic late heroics, while Brentford arrive looking to build momentum following a hard-fought battle against top-tier opposition. Expect a fierce London derby as both sides fight to climb the Premier League standings.</desc>
+    <desc lang="en">A fierce Premier League London derby unfolds at Craven Cottage as Fulham host Brentford in a high-stakes clash. Both squads look to make their mark amid intense managerial scrutiny and early-season tactical battles.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -119,7 +119,7 @@
   <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-Fulham.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Brentford vs Fulham</sub-title>
-    <desc lang="en">Fulham return to Craven Cottage seeking a vital spark after dramatic late heroics, while Brentford arrive looking to build momentum following a hard-fought battle against top-tier opposition. Expect a fierce London derby as both sides fight to climb the Premier League standings.</desc>
+    <desc lang="en">A fierce Premier League London derby unfolds at Craven Cottage as Fulham host Brentford in a high-stakes clash. Both squads look to make their mark amid intense managerial scrutiny and early-season tactical battles.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -155,7 +155,7 @@
   <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-NewcastleUnited.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Newcastle United vs Ipswich Town</sub-title>
-    <desc lang="en">Molding under the weight of a painful derby defeat to Sunderland, Newcastle United manager Matthias Jaissle looks to bounce back as his side travels to Portman Road to face Ipswich Town. Expect high drama and fierce Premier League intensity as Newcastle United tries to recover its stride against a determined Ipswich Town squad.</desc>
+    <desc lang="en">Bumping heads at Portman Road, Ipswich Town look to capitalize as Newcastle United try to rebound from a painful Tyne-Wear derby defeat that left the Magpies bruised and searching for answers.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -191,7 +191,7 @@
   <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-IpswichTown.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Newcastle United vs Ipswich Town</sub-title>
-    <desc lang="en">Molding under the weight of a painful derby defeat to Sunderland, Newcastle United manager Matthias Jaissle looks to bounce back as his side travels to Portman Road to face Ipswich Town. Expect high drama and fierce Premier League intensity as Newcastle United tries to recover its stride against a determined Ipswich Town squad.</desc>
+    <desc lang="en">Bumping heads at Portman Road, Ipswich Town look to capitalize as Newcastle United try to rebound from a painful Tyne-Wear derby defeat that left the Magpies bruised and searching for answers.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -227,7 +227,7 @@
   <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-LeedsUnited.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Leeds United vs Liverpool</sub-title>
-    <desc lang="en">Anfield braces for high-stakes Premier League drama as Liverpool seeks to cure its lingering attacking dysfunction against a surging Leeds United side. With attacking wastefulness testing patience on Merseyside, the hosts must sharpen their edge or risk being punished by a visiting Leeds squad quietly building impressive momentum.</desc>
+    <desc lang="en">Liverpool face a severe test of their defensive resolve at Anfield as Leeds United arrive carrying fresh injury blows without Noah Okafor, while mounting fitness doubts surrounding Virgil van Dijk threaten to shake up the tactical battleground.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -263,7 +263,7 @@
   <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-Liverpool.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Leeds United vs Liverpool</sub-title>
-    <desc lang="en">Anfield braces for high-stakes Premier League drama as Liverpool seeks to cure its lingering attacking dysfunction against a surging Leeds United side. With attacking wastefulness testing patience on Merseyside, the hosts must sharpen their edge or risk being punished by a visiting Leeds squad quietly building impressive momentum.</desc>
+    <desc lang="en">Liverpool face a severe test of their defensive resolve at Anfield as Leeds United arrive carrying fresh injury blows without Noah Okafor, while mounting fitness doubts surrounding Virgil van Dijk threaten to shake up the tactical battleground.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -299,7 +299,7 @@
   <programme start="20261212173000 +0000" stop="20261212194000 +0000" channel="EPL-Chelsea.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Chelsea vs Manchester City</sub-title>
-    <desc lang="en">Amid mounting off-pitch controversies swirling around their ownership, Manchester City return to action at the Etihad Stadium to host Chelsea in a high-stakes clash between two of the Premier League's traditional heavyweights.</desc>
+    <desc lang="en">Manchester City faces fierce scrutiny off the pitch as financial accounts and mayoral records take center stage before welcoming Chelsea to the Etihad Stadium. Chelsea looks to capitalize on any turbulence in this heavyweight clash between two of the Premier League elite.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -335,7 +335,7 @@
   <programme start="20261212173000 +0000" stop="20261212194000 +0000" channel="EPL-ManchesterCity.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Chelsea vs Manchester City</sub-title>
-    <desc lang="en">Amid mounting off-pitch controversies swirling around their ownership, Manchester City return to action at the Etihad Stadium to host Chelsea in a high-stakes clash between two of the Premier League's traditional heavyweights.</desc>
+    <desc lang="en">Manchester City faces fierce scrutiny off the pitch as financial accounts and mayoral records take center stage before welcoming Chelsea to the Etihad Stadium. Chelsea looks to capitalize on any turbulence in this heavyweight clash between two of the Premier League elite.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -371,7 +371,7 @@
   <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-Bournemouth.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">AFC Bournemouth vs Arsenal</sub-title>
-    <desc lang="en">Carrying the weight of scrutiny over their attacking depth, Arsenal return to the Emirates Stadium looking to make a fierce statement against a resilient AFC Bournemouth squad. Mikel Arteta aims to quiet any doubts about his frontline as the Gunners put their impressive Premier League campaign on the line against a dangerous visiting side.</desc>
+    <desc lang="en">Desperate to snap a frustrating winless skid, Arsenal returns to Emirates Stadium to defend their championship pedigree against a dangerous AFC Bournemouth side looking to spring a massive Premier League upset.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -407,7 +407,7 @@
   <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-Arsenal.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">AFC Bournemouth vs Arsenal</sub-title>
-    <desc lang="en">Carrying the weight of scrutiny over their attacking depth, Arsenal return to the Emirates Stadium looking to make a fierce statement against a resilient AFC Bournemouth squad. Mikel Arteta aims to quiet any doubts about his frontline as the Gunners put their impressive Premier League campaign on the line against a dangerous visiting side.</desc>
+    <desc lang="en">Desperate to snap a frustrating winless skid, Arsenal returns to Emirates Stadium to defend their championship pedigree against a dangerous AFC Bournemouth side looking to spring a massive Premier League upset.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -443,7 +443,7 @@
   <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-Everton.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Everton vs Brighton &amp; Hove Albion</sub-title>
-    <desc lang="en">Everton arrives at the American Express Stadium desperately seeking a spark to snap a frustrating four-match winless run. Standing in their way is a confident Brighton &amp; Hove Albion side eager to capitalize on visiting vulnerabilities and climb the Premier League table.</desc>
+    <desc lang="en">Brighton &amp; Hove Albion looks to capitalize on solid home form at the American Express Stadium as they welcome an Everton side eager to climb the Premier League table. Both clubs clash in a high-stakes tactical battle with crucial points on the line.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -479,7 +479,7 @@
   <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-Brighton.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Everton vs Brighton &amp; Hove Albion</sub-title>
-    <desc lang="en">Everton arrives at the American Express Stadium desperately seeking a spark to snap a frustrating four-match winless run. Standing in their way is a confident Brighton &amp; Hove Albion side eager to capitalize on visiting vulnerabilities and climb the Premier League table.</desc>
+    <desc lang="en">Brighton &amp; Hove Albion looks to capitalize on solid home form at the American Express Stadium as they welcome an Everton side eager to climb the Premier League table. Both clubs clash in a high-stakes tactical battle with crucial points on the line.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -515,7 +515,7 @@
   <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-NottinghamForest.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Nottingham Forest vs Sunderland</sub-title>
-    <desc lang="en">Riding the euphoric wave of a monumental derby triumph, Sunderland return to the Stadium of Light seeking to build crucial momentum against a resilient Nottingham Forest side desperate to climb the Premier League table.</desc>
+    <desc lang="en">A revitalized Sunderland attack gets a massive boost at the Stadium of Light as Brian Brobbey returns from injury to face a resilient Nottingham Forest side. Both Premier League clubs are desperate to climb the table and convert hard-fought performances into crucial three points under the Wearside lights.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -551,7 +551,7 @@
   <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-Sunderland.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Nottingham Forest vs Sunderland</sub-title>
-    <desc lang="en">Riding the euphoric wave of a monumental derby triumph, Sunderland return to the Stadium of Light seeking to build crucial momentum against a resilient Nottingham Forest side desperate to climb the Premier League table.</desc>
+    <desc lang="en">A revitalized Sunderland attack gets a massive boost at the Stadium of Light as Brian Brobbey returns from injury to face a resilient Nottingham Forest side. Both Premier League clubs are desperate to climb the table and convert hard-fought performances into crucial three points under the Wearside lights.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -587,7 +587,7 @@
   <programme start="20261213163000 +0000" stop="20261213184000 +0000" channel="EPL-AstonVilla.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Aston Villa vs Coventry City</sub-title>
-    <desc lang="en">Coventry City returns to action at the Coventry Building Society Arena to host Aston Villa in a high-stakes Premier League showdown. Coventry City looks to bounce back from recent heartbreak and climb the table against a formidable Aston Villa squad eager to secure crucial away points.</desc>
+    <desc lang="en">High-flying Aston Villa travel to the Coventry Building Society Arena to face Coventry City as the hosts channel their frustrations from a chaotic week following off-pitch controversy.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -623,7 +623,7 @@
   <programme start="20261213163000 +0000" stop="20261213184000 +0000" channel="EPL-CoventryCity.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Aston Villa vs Coventry City</sub-title>
-    <desc lang="en">Coventry City returns to action at the Coventry Building Society Arena to host Aston Villa in a high-stakes Premier League showdown. Coventry City looks to bounce back from recent heartbreak and climb the table against a formidable Aston Villa squad eager to secure crucial away points.</desc>
+    <desc lang="en">High-flying Aston Villa travel to the Coventry Building Society Arena to face Coventry City as the hosts channel their frustrations from a chaotic week following off-pitch controversy.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -659,7 +659,7 @@
   <programme start="20261213190000 +0000" stop="20261213211000 +0000" channel="EPL-ManchesterUnited.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Manchester United vs Crystal Palace</sub-title>
-    <desc lang="en">Under immense relegation pressure and desperate for a January transfer turnaround, Manchester United travels to Selhurst Park to face Crystal Palace in a high-stakes Premier League showdown where both struggling sides desperately need a vital win.</desc>
+    <desc lang="en">Desperate for a turning point in their struggling Premier League campaigns, Crystal Palace welcomes Manchester United to Selhurst Park as both sides look to climb out of their alarming early-season slumps.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -695,7 +695,7 @@
   <programme start="20261213190000 +0000" stop="20261213211000 +0000" channel="EPL-CrystalPalace.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Manchester United vs Crystal Palace</sub-title>
-    <desc lang="en">Under immense relegation pressure and desperate for a January transfer turnaround, Manchester United travels to Selhurst Park to face Crystal Palace in a high-stakes Premier League showdown where both struggling sides desperately need a vital win.</desc>
+    <desc lang="en">Desperate for a turning point in their struggling Premier League campaigns, Crystal Palace welcomes Manchester United to Selhurst Park as both sides look to climb out of their alarming early-season slumps.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -803,7 +803,7 @@
   <programme start="20261219123000 +0000" stop="20261219144000 +0000" channel="EPL-NewcastleUnited.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Newcastle United vs Brentford</sub-title>
-    <desc lang="en">Under-fire boss Matthias Jaissle looks to lift Newcastle United from the bitter pain of a Tyne-Wear derby defeat as they travel to face Brentford at the Gtech Community Stadium. Brentford enter this Premier League clash aiming to capitalize on their strong home form against a wounded visitors squad looking to bounce back.</desc>
+    <desc lang="en">Under the leadership of manager Matthias Jaissle, Newcastle United travel to the Gtech Community Stadium looking to rebound quickly from a painful Tyne-Wear derby defeat against Sunderland, but a resilient Brentford squad awaits with their strong home form on the line.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -839,7 +839,7 @@
   <programme start="20261219123000 +0000" stop="20261219144000 +0000" channel="EPL-Brentford.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Newcastle United vs Brentford</sub-title>
-    <desc lang="en">Under-fire boss Matthias Jaissle looks to lift Newcastle United from the bitter pain of a Tyne-Wear derby defeat as they travel to face Brentford at the Gtech Community Stadium. Brentford enter this Premier League clash aiming to capitalize on their strong home form against a wounded visitors squad looking to bounce back.</desc>
+    <desc lang="en">Under the leadership of manager Matthias Jaissle, Newcastle United travel to the Gtech Community Stadium looking to rebound quickly from a painful Tyne-Wear derby defeat against Sunderland, but a resilient Brentford squad awaits with their strong home form on the line.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -875,7 +875,7 @@
   <programme start="20261219150000 +0000" stop="20261219171000 +0000" channel="EPL-CoventryCity.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Coventry City vs AFC Bournemouth</sub-title>
-    <desc lang="en">AFC Bournemouth looks to build momentum at the Vitality Stadium as they host a resilient Coventry City side seeking an immediate bounce-back performance. High stakes and tactical intrigue take center stage on the south coast as both squads battle for crucial Premier League points.</desc>
+    <desc lang="en">AFC Bournemouth look to capitalize on their strong league form when they welcome Coventry City to the Vitality Stadium. Coventry City arrives under immense pressure following a turbulent week that saw the club prepare an official dossier for the Premier League regarding recent kickoff controversies.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -911,7 +911,7 @@
   <programme start="20261219150000 +0000" stop="20261219171000 +0000" channel="EPL-Bournemouth.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Coventry City vs AFC Bournemouth</sub-title>
-    <desc lang="en">AFC Bournemouth looks to build momentum at the Vitality Stadium as they host a resilient Coventry City side seeking an immediate bounce-back performance. High stakes and tactical intrigue take center stage on the south coast as both squads battle for crucial Premier League points.</desc>
+    <desc lang="en">AFC Bournemouth look to capitalize on their strong league form when they welcome Coventry City to the Vitality Stadium. Coventry City arrives under immense pressure following a turbulent week that saw the club prepare an official dossier for the Premier League regarding recent kickoff controversies.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -947,7 +947,7 @@
   <programme start="20261219150000 +0000" stop="20261219171000 +0000" channel="EPL-Fulham.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Fulham vs Leeds United</sub-title>
-    <desc lang="en">Buoyed by a dramatic late equalizer in their previous outing, Fulham travel to Elland Road to test their resilience against a strong Leeds United side looking to capitalize on home turf in this high-stakes Premier League clash.</desc>
+    <desc lang="en">Leeds United returns to Elland Road looking to capitalize on their strong home form as they host Fulham in a crucial Premier League clash. The visitors arrive hunting for a rare away victory to spark their campaign and climb out of the lower reaches of the table.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -983,7 +983,7 @@
   <programme start="20261219150000 +0000" stop="20261219171000 +0000" channel="EPL-LeedsUnited.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Fulham vs Leeds United</sub-title>
-    <desc lang="en">Buoyed by a dramatic late equalizer in their previous outing, Fulham travel to Elland Road to test their resilience against a strong Leeds United side looking to capitalize on home turf in this high-stakes Premier League clash.</desc>
+    <desc lang="en">Leeds United returns to Elland Road looking to capitalize on their strong home form as they host Fulham in a crucial Premier League clash. The visitors arrive hunting for a rare away victory to spark their campaign and climb out of the lower reaches of the table.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1019,7 +1019,7 @@
   <programme start="20261219150000 +0000" stop="20261219171000 +0000" channel="EPL-HullCity.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Hull City vs Manchester City</sub-title>
-    <desc lang="en">Amid intense off-pitch scrutiny surrounding ongoing club investigations, Manchester City return to Premier League action at the Etihad Stadium to face a resilient Hull City side looking to exploit any lingering distractions.</desc>
+    <desc lang="en">Against a backdrop of intense off-pitch scrutiny and fresh financial investigations, Manchester City returns to the Etihad Stadium to host Hull City in a high-stakes Premier League clash. Enzo Maresca leads the squad into battle facing his former club, looking to silence the ongoing boardroom drama with a dominant home performance.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1055,7 +1055,7 @@
   <programme start="20261219150000 +0000" stop="20261219171000 +0000" channel="EPL-ManchesterCity.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Hull City vs Manchester City</sub-title>
-    <desc lang="en">Amid intense off-pitch scrutiny surrounding ongoing club investigations, Manchester City return to Premier League action at the Etihad Stadium to face a resilient Hull City side looking to exploit any lingering distractions.</desc>
+    <desc lang="en">Against a backdrop of intense off-pitch scrutiny and fresh financial investigations, Manchester City returns to the Etihad Stadium to host Hull City in a high-stakes Premier League clash. Enzo Maresca leads the squad into battle facing his former club, looking to silence the ongoing boardroom drama with a dominant home performance.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1091,7 +1091,7 @@
   <programme start="20261219173000 +0000" stop="20261219194000 +0000" channel="EPL-TottenhamHotspur.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Tottenham Hotspur vs Liverpool</sub-title>
-    <desc lang="en">Anfield plays host to a high-stakes clash between Premier League giants Liverpool and Tottenham Hotspur as both sides look to sharpen their cutting edge. Liverpool enters this pivotal fixture seeking to resolve lingering attacking frustrations under the bright lights of a fierce traditional rivalry.</desc>
+    <desc lang="en">Anfield braces for high-stakes Premier League drama as Liverpool host Tottenham Hotspur with defensive doubts looming over the squad. The traditional Big Six heavyweights collide in a fierce battle as both clubs look to make a statement and climb the table.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1127,7 +1127,7 @@
   <programme start="20261219173000 +0000" stop="20261219194000 +0000" channel="EPL-Liverpool.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Tottenham Hotspur vs Liverpool</sub-title>
-    <desc lang="en">Anfield plays host to a high-stakes clash between Premier League giants Liverpool and Tottenham Hotspur as both sides look to sharpen their cutting edge. Liverpool enters this pivotal fixture seeking to resolve lingering attacking frustrations under the bright lights of a fierce traditional rivalry.</desc>
+    <desc lang="en">Anfield braces for high-stakes Premier League drama as Liverpool host Tottenham Hotspur with defensive doubts looming over the squad. The traditional Big Six heavyweights collide in a fierce battle as both clubs look to make a statement and climb the table.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1163,7 +1163,7 @@
   <programme start="20261220140000 +0000" stop="20261220161000 +0000" channel="EPL-IpswichTown.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Ipswich Town vs Brighton &amp; Hove Albion</sub-title>
-    <desc lang="en">Brighton &amp; Hove Albion return to the American Express Stadium looking to capitalize on their stellar campaign against a resilient Ipswich Town side fighting desperately to climb out of the Premier League relegation zone.</desc>
+    <desc lang="en">Brighton &amp; Hove Albion return to the American Express Stadium looking to capitalize on their strong campaign against an Ipswich Town side desperate to climb out of trouble. Tactical battles take center stage as the Premier League's managerial landscape shifts into high gear.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1199,7 +1199,7 @@
   <programme start="20261220140000 +0000" stop="20261220161000 +0000" channel="EPL-Brighton.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Ipswich Town vs Brighton &amp; Hove Albion</sub-title>
-    <desc lang="en">Brighton &amp; Hove Albion return to the American Express Stadium looking to capitalize on their stellar campaign against a resilient Ipswich Town side fighting desperately to climb out of the Premier League relegation zone.</desc>
+    <desc lang="en">Brighton &amp; Hove Albion return to the American Express Stadium looking to capitalize on their strong campaign against an Ipswich Town side desperate to climb out of trouble. Tactical battles take center stage as the Premier League's managerial landscape shifts into high gear.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1235,7 +1235,7 @@
   <programme start="20261220140000 +0000" stop="20261220161000 +0000" channel="EPL-Everton.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Everton vs Nottingham Forest</sub-title>
-    <desc lang="en">Everton looks to snap a frustrating four-match winless slide as they travel to face Nottingham Forest at The City Ground in a high-stakes Premier League showdown. Desperate for a turning point, the visitors must sharpen their edge against a determined Nottingham Forest side eager to protect home turf.</desc>
+    <desc lang="en">Nottingham Forest welcome Everton to The City Ground for a crucial Premier League clash as both sides look to climb the table. Expect high-stakes drama on the pitch as these two historic clubs battle for vital three points.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1271,7 +1271,7 @@
   <programme start="20261220140000 +0000" stop="20261220161000 +0000" channel="EPL-NottinghamForest.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Everton vs Nottingham Forest</sub-title>
-    <desc lang="en">Everton looks to snap a frustrating four-match winless slide as they travel to face Nottingham Forest at The City Ground in a high-stakes Premier League showdown. Desperate for a turning point, the visitors must sharpen their edge against a determined Nottingham Forest side eager to protect home turf.</desc>
+    <desc lang="en">Nottingham Forest welcome Everton to The City Ground for a crucial Premier League clash as both sides look to climb the table. Expect high-stakes drama on the pitch as these two historic clubs battle for vital three points.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1307,7 +1307,7 @@
   <programme start="20261220140000 +0000" stop="20261220161000 +0000" channel="EPL-CrystalPalace.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Crystal Palace vs Sunderland</sub-title>
-    <desc lang="en">Riding the emotional high of a fierce Tyne-Wear derby triumph, Sunderland return to the Stadium of Light seeking crucial momentum as they host a struggling Crystal Palace side desperate to escape a deep Premier League slump.</desc>
+    <desc lang="en">Desperate for a spark to lift them out of their slump, Sunderland welcome Crystal Palace to the Stadium of Light as both struggling sides battle to ignite their Premier League campaigns.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1343,7 +1343,7 @@
   <programme start="20261220140000 +0000" stop="20261220161000 +0000" channel="EPL-Sunderland.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Crystal Palace vs Sunderland</sub-title>
-    <desc lang="en">Riding the emotional high of a fierce Tyne-Wear derby triumph, Sunderland return to the Stadium of Light seeking crucial momentum as they host a struggling Crystal Palace side desperate to escape a deep Premier League slump.</desc>
+    <desc lang="en">Desperate for a spark to lift them out of their slump, Sunderland welcome Crystal Palace to the Stadium of Light as both struggling sides battle to ignite their Premier League campaigns.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1379,7 +1379,7 @@
   <programme start="20261220163000 +0000" stop="20261220184000 +0000" channel="EPL-ManchesterUnited.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Manchester United vs Arsenal</sub-title>
-    <desc lang="en">Struggling near the relegation threat, Manchester United face a massive test at the Emirates Stadium against title contenders Arsenal as mounting January transfer pressure and fierce Big Six rivalry fuel high-stakes Premier League drama.</desc>
+    <desc lang="en">Title-chasing Arsenal host struggling Manchester United at Emirates Stadium as two titans of English football collide. The high-flying hosts aim to exploit their fierce rivals' dismal league form in front of a roaring London crowd.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1415,7 +1415,7 @@
   <programme start="20261220163000 +0000" stop="20261220184000 +0000" channel="EPL-Arsenal.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Manchester United vs Arsenal</sub-title>
-    <desc lang="en">Struggling near the relegation threat, Manchester United face a massive test at the Emirates Stadium against title contenders Arsenal as mounting January transfer pressure and fierce Big Six rivalry fuel high-stakes Premier League drama.</desc>
+    <desc lang="en">Title-chasing Arsenal host struggling Manchester United at Emirates Stadium as two titans of English football collide. The high-flying hosts aim to exploit their fierce rivals' dismal league form in front of a roaring London crowd.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1451,7 +1451,7 @@
   <programme start="20261221200000 +0000" stop="20261221221000 +0000" channel="EPL-AstonVilla.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Aston Villa vs Chelsea</sub-title>
-    <desc lang="en">Stamford Bridge hosts a high-stakes Premier League clash as Chelsea seeks to climb the table against a resilient Aston Villa squad looking to make a statement on the road.</desc>
+    <desc lang="en">Stamford Bridge hosts a high stakes Premier League showdown as Chelsea looks to defend home turf against a surging Aston Villa side. Tactical drama and fierce competition collide in London as both clubs chase crucial three points to elevate their standing in the table.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1487,7 +1487,7 @@
   <programme start="20261221200000 +0000" stop="20261221221000 +0000" channel="EPL-Chelsea.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Aston Villa vs Chelsea</sub-title>
-    <desc lang="en">Stamford Bridge hosts a high-stakes Premier League clash as Chelsea seeks to climb the table against a resilient Aston Villa squad looking to make a statement on the road.</desc>
+    <desc lang="en">Stamford Bridge hosts a high stakes Premier League showdown as Chelsea looks to defend home turf against a surging Aston Villa side. Tactical drama and fierce competition collide in London as both clubs chase crucial three points to elevate their standing in the table.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
