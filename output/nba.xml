@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261211230915 +0000" generator-info-name="epgxmltv-nba/1.0" generator-info-url="https://github.com/philipsaad/epgxmltv">
+<tv date="20261212215450 +0000" generator-info-name="epgxmltv-nba/1.0" generator-info-url="https://github.com/philipsaad/epgxmltv">
   <channel id="NBA-AtlantaHawks.us">
     <display-name>Atlanta Hawks</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/nba/500-dark/atl.png" />
@@ -120,84 +120,10 @@
     <display-name>Washington Wizards</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/nba/500-dark/wsh.png" />
   </channel>
-  <programme start="20261212010000 +0000" stop="20261212033000 +0000" channel="NBA-SanAntonioSpurs.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">San Antonio Spurs @ Boston Celtics</sub-title>
-    <desc lang="en">Unfinished business takes center stage at Hinkle Fieldhouse as the San Antonio Spurs battle the Boston Celtics for the NBA Cup Championship. The ultimate in-season crown is on the line as these powerhouse franchises clash with a piece of history up for grabs.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <category lang="en">NBA Cup Championship</category>
-    <keyword lang="en">San Antonio Spurs</keyword>
-    <keyword lang="en">Boston Celtics</keyword>
-    <keyword lang="en">Hinkle Fieldhouse</keyword>
-    <keyword lang="en">Indianapolis</keyword>
-    <keyword lang="en">NBA Cup Championship</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261212010000 +0000" stop="20261212033000 +0000" channel="NBA-BostonCeltics.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">San Antonio Spurs @ Boston Celtics</sub-title>
-    <desc lang="en">Unfinished business takes center stage at Hinkle Fieldhouse as the San Antonio Spurs battle the Boston Celtics for the NBA Cup Championship. The ultimate in-season crown is on the line as these powerhouse franchises clash with a piece of history up for grabs.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <category lang="en">NBA Cup Championship</category>
-    <keyword lang="en">San Antonio Spurs</keyword>
-    <keyword lang="en">Boston Celtics</keyword>
-    <keyword lang="en">Hinkle Fieldhouse</keyword>
-    <keyword lang="en">Indianapolis</keyword>
-    <keyword lang="en">NBA Cup Championship</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
   <programme start="20261212220000 +0000" stop="20261213003000 +0000" channel="NBA-MilwaukeeBucks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Milwaukee Bucks @ Memphis Grizzlies</sub-title>
-    <desc lang="en">The high-flying Memphis Grizzlies defend their home court at FedExForum against a struggling Milwaukee Bucks squad looking to spark a turnaround. Western Conference contenders look to assert their dominance as the visiting Milwaukee Bucks fight to reverse a difficult early-season slide.</desc>
+    <desc lang="en">The Memphis Grizzlies look to defend their home court at FedExForum as they host the struggling Milwaukee Bucks in an interconference clash.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -232,7 +158,7 @@
   <programme start="20261212220000 +0000" stop="20261213003000 +0000" channel="NBA-MemphisGrizzlies.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Milwaukee Bucks @ Memphis Grizzlies</sub-title>
-    <desc lang="en">The high-flying Memphis Grizzlies defend their home court at FedExForum against a struggling Milwaukee Bucks squad looking to spark a turnaround. Western Conference contenders look to assert their dominance as the visiting Milwaukee Bucks fight to reverse a difficult early-season slide.</desc>
+    <desc lang="en">The Memphis Grizzlies look to defend their home court at FedExForum as they host the struggling Milwaukee Bucks in an interconference clash.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -267,7 +193,7 @@
   <programme start="20261213000000 +0000" stop="20261213023000 +0000" channel="NBA-CharlotteHornets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Charlotte Hornets @ Washington Wizards</sub-title>
-    <desc lang="en">Desperate to halt a painful three-game skid, the Charlotte Hornets roll into the nation's capital to clash with the Washington Wizards in a high-stakes Eastern Conference battle. Both struggling squads look to ignite their seasons and climb the standings inside Capital One Arena.</desc>
+    <desc lang="en">The Charlotte Hornets look to snap a painful three-game slide as they clash with the Washington Wizards inside Capital One Arena for crucial Eastern Conference positioning. Both squads battle to reverse their fortunes as the mid-season playoff race begins to heat up.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -302,7 +228,7 @@
   <programme start="20261213000000 +0000" stop="20261213023000 +0000" channel="NBA-WashingtonWizards.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Charlotte Hornets @ Washington Wizards</sub-title>
-    <desc lang="en">Desperate to halt a painful three-game skid, the Charlotte Hornets roll into the nation's capital to clash with the Washington Wizards in a high-stakes Eastern Conference battle. Both struggling squads look to ignite their seasons and climb the standings inside Capital One Arena.</desc>
+    <desc lang="en">The Charlotte Hornets look to snap a painful three-game slide as they clash with the Washington Wizards inside Capital One Arena for crucial Eastern Conference positioning. Both squads battle to reverse their fortunes as the mid-season playoff race begins to heat up.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -407,7 +333,7 @@
   <programme start="20261213010000 +0000" stop="20261213033000 +0000" channel="NBA-GoldenStateWarriors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Golden State Warriors @ Cleveland Cavaliers</sub-title>
-    <desc lang="en">Under heavy scrutiny amid stinging critiques over their championship urgency, the Cleveland Cavaliers desperately look to halt a home skid as they welcome the Golden State Warriors to Rocket Arena for a high-stakes cross-conference clash.</desc>
+    <desc lang="en">The Golden State Warriors open a tough road trip against the Cleveland Cavaliers as shorthanded visitors look to silence critics on the road. The Cleveland Cavaliers host the matchup at Rocket Arena searching for a statement performance to quiet swirling doubts about their commitment to winning.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -442,7 +368,7 @@
   <programme start="20261213010000 +0000" stop="20261213033000 +0000" channel="NBA-ClevelandCavaliers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Golden State Warriors @ Cleveland Cavaliers</sub-title>
-    <desc lang="en">Under heavy scrutiny amid stinging critiques over their championship urgency, the Cleveland Cavaliers desperately look to halt a home skid as they welcome the Golden State Warriors to Rocket Arena for a high-stakes cross-conference clash.</desc>
+    <desc lang="en">The Golden State Warriors open a tough road trip against the Cleveland Cavaliers as shorthanded visitors look to silence critics on the road. The Cleveland Cavaliers host the matchup at Rocket Arena searching for a statement performance to quiet swirling doubts about their commitment to winning.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -477,7 +403,7 @@
   <programme start="20261213013000 +0000" stop="20261213040000 +0000" channel="NBA-NewYorkKnicks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">New York Knicks @ Miami Heat</sub-title>
-    <desc lang="en">The Miami Heat put their impressive home win streak on the line at Kaseya Center as they clash with the New York Knicks in a high-stakes Eastern Conference showdown.</desc>
+    <desc lang="en">The surging Miami Heat put their home win streak on the line at Kaseya Center as they host the New York Knicks for high-voltage Eastern Conference supremacy.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -512,7 +438,7 @@
   <programme start="20261213013000 +0000" stop="20261213040000 +0000" channel="NBA-MiamiHeat.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">New York Knicks @ Miami Heat</sub-title>
-    <desc lang="en">The Miami Heat put their impressive home win streak on the line at Kaseya Center as they clash with the New York Knicks in a high-stakes Eastern Conference showdown.</desc>
+    <desc lang="en">The surging Miami Heat put their home win streak on the line at Kaseya Center as they host the New York Knicks for high-voltage Eastern Conference supremacy.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -617,7 +543,7 @@
   <programme start="20261213023000 +0000" stop="20261213050000 +0000" channel="NBA-DenverNuggets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Denver Nuggets @ Utah Jazz</sub-title>
-    <desc lang="en">Fresh off a stunning buzzer-beating thriller, the Utah Jazz look to harness that momentum at home against the Denver Nuggets, who arrive eager to halt their lingering road struggles in this high-stakes Western Conference clash.</desc>
+    <desc lang="en">Riding high on a dramatic buzzer-beating thrill, the Utah Jazz return home to the Delta Center looking to keep their momentum rolling against the Denver Nuggets, who arrive eager to snap a frustrating road losing skid in this fierce Western Conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -652,7 +578,7 @@
   <programme start="20261213023000 +0000" stop="20261213050000 +0000" channel="NBA-UtahJazz.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Denver Nuggets @ Utah Jazz</sub-title>
-    <desc lang="en">Fresh off a stunning buzzer-beating thriller, the Utah Jazz look to harness that momentum at home against the Denver Nuggets, who arrive eager to halt their lingering road struggles in this high-stakes Western Conference clash.</desc>
+    <desc lang="en">Riding high on a dramatic buzzer-beating thrill, the Utah Jazz return home to the Delta Center looking to keep their momentum rolling against the Denver Nuggets, who arrive eager to snap a frustrating road losing skid in this fierce Western Conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -687,7 +613,7 @@
   <programme start="20261213030000 +0000" stop="20261213053000 +0000" channel="NBA-AtlantaHawks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Atlanta Hawks @ Portland Trail Blazers</sub-title>
-    <desc lang="en">Looking to bounce back from a tough recent defeat, the Portland Trail Blazers return home to host the Atlanta Hawks in a high-stakes interconference battle at the Moda Center. Both squads clash as the Portland Trail Blazers and the Atlanta Hawks fight to assert their dominance near the top of their respective conference standings.</desc>
+    <desc lang="en">The Atlanta Hawks visit the Moda Center to clash with the Portland Trail Blazers in an explosive cross-conference battle as both surging playoff contenders look to make a statement.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -722,7 +648,7 @@
   <programme start="20261213030000 +0000" stop="20261213053000 +0000" channel="NBA-PortlandTrailBlazers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Atlanta Hawks @ Portland Trail Blazers</sub-title>
-    <desc lang="en">Looking to bounce back from a tough recent defeat, the Portland Trail Blazers return home to host the Atlanta Hawks in a high-stakes interconference battle at the Moda Center. Both squads clash as the Portland Trail Blazers and the Atlanta Hawks fight to assert their dominance near the top of their respective conference standings.</desc>
+    <desc lang="en">The Atlanta Hawks visit the Moda Center to clash with the Portland Trail Blazers in an explosive cross-conference battle as both surging playoff contenders look to make a statement.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -757,7 +683,7 @@
   <programme start="20261213200000 +0000" stop="20261213223000 +0000" channel="NBA-BostonCeltics.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Boston Celtics @ Brooklyn Nets</sub-title>
-    <desc lang="en">Atlantic Division rivals clash at Barclays Center as the Boston Celtics take on the Brooklyn Nets. The surging Boston Celtics look to assert their dominance on the road against a scrappy Brooklyn Nets squad looking to make a statement.</desc>
+    <desc lang="en">Fresh off their NBA Cup triumph, the Boston Celtics bring their championship swagger into Barclays Center to clash with the Brooklyn Nets in a high-voltage divisional battle.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -792,7 +718,7 @@
   <programme start="20261213200000 +0000" stop="20261213223000 +0000" channel="NBA-BrooklynNets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Boston Celtics @ Brooklyn Nets</sub-title>
-    <desc lang="en">Atlantic Division rivals clash at Barclays Center as the Boston Celtics take on the Brooklyn Nets. The surging Boston Celtics look to assert their dominance on the road against a scrappy Brooklyn Nets squad looking to make a statement.</desc>
+    <desc lang="en">Fresh off their NBA Cup triumph, the Boston Celtics bring their championship swagger into Barclays Center to clash with the Brooklyn Nets in a high-voltage divisional battle.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -827,7 +753,7 @@
   <programme start="20261213203000 +0000" stop="20261213230000 +0000" channel="NBA-TorontoRaptors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Toronto Raptors @ Oklahoma City Thunder</sub-title>
-    <desc lang="en">NBA. Toronto Raptors (10-13) visit Oklahoma City Thunder (12-12) at Paycom Center in Oklahoma City, OK.</desc>
+    <desc lang="en">The Toronto Raptors roll into Paycom Center looking to ignite their climb in the Eastern Conference against an Oklahoma City Thunder squad desperate to shatter a frustrating home skid. Expect high-octane hardwood drama as both conference rivals battle for crucial mid-season momentum.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -862,7 +788,7 @@
   <programme start="20261213203000 +0000" stop="20261213230000 +0000" channel="NBA-OklahomaCityThunder.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Toronto Raptors @ Oklahoma City Thunder</sub-title>
-    <desc lang="en">NBA. Toronto Raptors (10-13) visit Oklahoma City Thunder (12-12) at Paycom Center in Oklahoma City, OK.</desc>
+    <desc lang="en">The Toronto Raptors roll into Paycom Center looking to ignite their climb in the Eastern Conference against an Oklahoma City Thunder squad desperate to shatter a frustrating home skid. Expect high-octane hardwood drama as both conference rivals battle for crucial mid-season momentum.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -897,7 +823,7 @@
   <programme start="20261213220000 +0000" stop="20261214003000 +0000" channel="NBA-DetroitPistons.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Detroit Pistons @ Indiana Pacers</sub-title>
-    <desc lang="en">A surging Detroit Pistons squad brings serious momentum to Gainbridge Fieldhouse to clash with the Indiana Pacers in a high-stakes divisional battle.</desc>
+    <desc lang="en">A fierce Central Division clash takes center stage as Thompson and the surging Detroit Pistons travel to face Siakam and the Indiana Pacers at Gainbridge Fieldhouse. The high-flying Detroit Pistons look to maintain their elite Eastern Conference standing against a hungry Indiana Pacers squad fighting to climb the ladder.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -932,7 +858,7 @@
   <programme start="20261213220000 +0000" stop="20261214003000 +0000" channel="NBA-IndianaPacers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Detroit Pistons @ Indiana Pacers</sub-title>
-    <desc lang="en">A surging Detroit Pistons squad brings serious momentum to Gainbridge Fieldhouse to clash with the Indiana Pacers in a high-stakes divisional battle.</desc>
+    <desc lang="en">A fierce Central Division clash takes center stage as Thompson and the surging Detroit Pistons travel to face Siakam and the Indiana Pacers at Gainbridge Fieldhouse. The high-flying Detroit Pistons look to maintain their elite Eastern Conference standing against a hungry Indiana Pacers squad fighting to climb the ladder.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -967,7 +893,7 @@
   <programme start="20261213230000 +0000" stop="20261214013000 +0000" channel="NBA-HoustonRockets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Houston Rockets @ Chicago Bulls</sub-title>
-    <desc lang="en">Riding a blistering seven-game win streak behind stellar play from Kevin Durant and Alperen Sengun, the Houston Rockets travel to the United Center to clash with the Chicago Bulls in a high-octane NBA showdown.</desc>
+    <desc lang="en">An electric showdown unfolds at the United Center as Kevin Durant and the surging Houston Rockets put their seven-game winning streak on the line against the Chicago Bulls.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1002,7 +928,7 @@
   <programme start="20261213230000 +0000" stop="20261214013000 +0000" channel="NBA-ChicagoBulls.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Houston Rockets @ Chicago Bulls</sub-title>
-    <desc lang="en">Riding a blistering seven-game win streak behind stellar play from Kevin Durant and Alperen Sengun, the Houston Rockets travel to the United Center to clash with the Chicago Bulls in a high-octane NBA showdown.</desc>
+    <desc lang="en">An electric showdown unfolds at the United Center as Kevin Durant and the surging Houston Rockets put their seven-game winning streak on the line against the Chicago Bulls.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1037,7 +963,7 @@
   <programme start="20261214000000 +0000" stop="20261214023000 +0000" channel="NBA-LAClippers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">LA Clippers @ San Antonio Spurs</sub-title>
-    <desc lang="en">High-flying San Antonio Spurs return to the hardwood at Frost Bank Center looking to handle business as they host the struggling LA Clippers in an explosive NBA regular season showdown.</desc>
+    <desc lang="en">NBA. LA Clippers (5-18) visit San Antonio Spurs (20-5) at Frost Bank Center in San Antonio, TX.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1072,7 +998,7 @@
   <programme start="20261214000000 +0000" stop="20261214023000 +0000" channel="NBA-SanAntonioSpurs.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">LA Clippers @ San Antonio Spurs</sub-title>
-    <desc lang="en">High-flying San Antonio Spurs return to the hardwood at Frost Bank Center looking to handle business as they host the struggling LA Clippers in an explosive NBA regular season showdown.</desc>
+    <desc lang="en">NBA. LA Clippers (5-18) visit San Antonio Spurs (20-5) at Frost Bank Center in San Antonio, TX.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1107,7 +1033,7 @@
   <programme start="20261214020000 +0000" stop="20261214043000 +0000" channel="NBA-NewOrleansPelicans.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">New Orleans Pelicans @ Sacramento Kings</sub-title>
-    <desc lang="en">Fresh off the heels of major roster shakeups, the New Orleans Pelicans roll into town to battle the Sacramento Kings at Golden 1 Center. Expect high-stakes drama and desperate play as both squads look to ignite their seasons and climb out of the Western Conference basement.</desc>
+    <desc lang="en">Desperate to snap a painful skid, the New Orleans Pelicans head on the road to clash with the Sacramento Kings inside Golden 1 Center as both struggling Western Conference squads look to reverse their fortunes.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1142,7 +1068,7 @@
   <programme start="20261214020000 +0000" stop="20261214043000 +0000" channel="NBA-SacramentoKings.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">New Orleans Pelicans @ Sacramento Kings</sub-title>
-    <desc lang="en">Fresh off the heels of major roster shakeups, the New Orleans Pelicans roll into town to battle the Sacramento Kings at Golden 1 Center. Expect high-stakes drama and desperate play as both squads look to ignite their seasons and climb out of the Western Conference basement.</desc>
+    <desc lang="en">Desperate to snap a painful skid, the New Orleans Pelicans head on the road to clash with the Sacramento Kings inside Golden 1 Center as both struggling Western Conference squads look to reverse their fortunes.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1177,7 +1103,7 @@
   <programme start="20261215000000 +0000" stop="20261215023000 +0000" channel="NBA-TorontoRaptors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Toronto Raptors @ Charlotte Hornets</sub-title>
-    <desc lang="en">Riding the momentum of Scottie Barnes and a sizzling recent victory, the Toronto Raptors travel to the Spectrum Center to clash with the Charlotte Hornets in an explosive Eastern Conference showdown.</desc>
+    <desc lang="en">The Toronto Raptors hit the road to clash with the Charlotte Hornets inside Spectrum Center in an urgent Eastern Conference battle. Both squads look to shake off recent struggles and ignite a surging run up the standings as the mid-season heat intensifies.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1212,7 +1138,7 @@
   <programme start="20261215000000 +0000" stop="20261215023000 +0000" channel="NBA-CharlotteHornets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Toronto Raptors @ Charlotte Hornets</sub-title>
-    <desc lang="en">Riding the momentum of Scottie Barnes and a sizzling recent victory, the Toronto Raptors travel to the Spectrum Center to clash with the Charlotte Hornets in an explosive Eastern Conference showdown.</desc>
+    <desc lang="en">The Toronto Raptors hit the road to clash with the Charlotte Hornets inside Spectrum Center in an urgent Eastern Conference battle. Both squads look to shake off recent struggles and ignite a surging run up the standings as the mid-season heat intensifies.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1247,7 +1173,7 @@
   <programme start="20261215000000 +0000" stop="20261215023000 +0000" channel="NBA-BrooklynNets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Brooklyn Nets @ Detroit Pistons</sub-title>
-    <desc lang="en">The high-flying Detroit Pistons return to Little Caesars Arena to defend their impressive 15-8 record against a resilient Brooklyn Nets squad looking to shake up the Eastern Conference. With trade chatter swirling around the league, expect an electric atmosphere as both teams battle for crucial early-season momentum.</desc>
+    <desc lang="en">Fierce Eastern Conference intensity takes center stage as the Detroit Pistons look to defend their turf against the Brooklyn Nets at Little Caesars Arena. The high-flying Detroit Pistons lean on their impressive early-season momentum to overpower a resilient Brooklyn Nets squad looking to make a statement.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1282,7 +1208,7 @@
   <programme start="20261215000000 +0000" stop="20261215023000 +0000" channel="NBA-DetroitPistons.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Brooklyn Nets @ Detroit Pistons</sub-title>
-    <desc lang="en">The high-flying Detroit Pistons return to Little Caesars Arena to defend their impressive 15-8 record against a resilient Brooklyn Nets squad looking to shake up the Eastern Conference. With trade chatter swirling around the league, expect an electric atmosphere as both teams battle for crucial early-season momentum.</desc>
+    <desc lang="en">Fierce Eastern Conference intensity takes center stage as the Detroit Pistons look to defend their turf against the Brooklyn Nets at Little Caesars Arena. The high-flying Detroit Pistons lean on their impressive early-season momentum to overpower a resilient Brooklyn Nets squad looking to make a statement.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1387,7 +1313,7 @@
   <programme start="20261215003000 +0000" stop="20261215030000 +0000" channel="NBA-WashingtonWizards.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Washington Wizards @ Boston Celtics</sub-title>
-    <desc lang="en">TD Garden plays host to an explosive clash as the Boston Celtics defend their home court against the visiting Washington Wizards. Expect high-octane hardwood drama as the battle-tested Boston Celtics look to showcase their championship mettle against a hungry Washington Wizards squad on the rise.</desc>
+    <desc lang="en">Fresh off an epic NBA Cup triumph, Jayson Tatum and the Boston Celtics return to TD Garden to defend their home court against the Washington Wizards in a high-stakes clash.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1422,7 +1348,7 @@
   <programme start="20261215003000 +0000" stop="20261215030000 +0000" channel="NBA-BostonCeltics.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Washington Wizards @ Boston Celtics</sub-title>
-    <desc lang="en">TD Garden plays host to an explosive clash as the Boston Celtics defend their home court against the visiting Washington Wizards. Expect high-octane hardwood drama as the battle-tested Boston Celtics look to showcase their championship mettle against a hungry Washington Wizards squad on the rise.</desc>
+    <desc lang="en">Fresh off an epic NBA Cup triumph, Jayson Tatum and the Boston Celtics return to TD Garden to defend their home court against the Washington Wizards in a high-stakes clash.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1457,7 +1383,7 @@
   <programme start="20261215010000 +0000" stop="20261215033000 +0000" channel="NBA-MiamiHeat.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Miami Heat @ Chicago Bulls</sub-title>
-    <desc lang="en">The Chicago Bulls return to the United Center looking to spark their season as they host the Miami Heat, who arrive riding a wave of momentum and holding firm near the top of the Eastern Conference standings.</desc>
+    <desc lang="en">High-flying Eastern Conference action takes over the United Center as the Chicago Bulls look to defend home court against the surging Miami Heat.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1492,7 +1418,7 @@
   <programme start="20261215010000 +0000" stop="20261215033000 +0000" channel="NBA-ChicagoBulls.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Miami Heat @ Chicago Bulls</sub-title>
-    <desc lang="en">The Chicago Bulls return to the United Center looking to spark their season as they host the Miami Heat, who arrive riding a wave of momentum and holding firm near the top of the Eastern Conference standings.</desc>
+    <desc lang="en">High-flying Eastern Conference action takes over the United Center as the Chicago Bulls look to defend home court against the surging Miami Heat.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1527,7 +1453,7 @@
   <programme start="20261215010000 +0000" stop="20261215033000 +0000" channel="NBA-MilwaukeeBucks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Milwaukee Bucks @ Dallas Mavericks</sub-title>
-    <desc lang="en">Fresh off a dominant blowout performance, Cooper Flagg and Daniel Gafford look to keep the momentum rolling as the Dallas Mavericks host the struggling Milwaukee Bucks at the American Airlines Center.</desc>
+    <desc lang="en">Superstar firepower clashes as the Dallas Mavericks host the Milwaukee Bucks at the American Airlines Center in a high-stakes regular season showdown. Will the struggling Milwaukee Bucks find a spark on the road, or can the Dallas Mavericks defend their home court and climb the standings?</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1562,7 +1488,7 @@
   <programme start="20261215010000 +0000" stop="20261215033000 +0000" channel="NBA-DallasMavericks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Milwaukee Bucks @ Dallas Mavericks</sub-title>
-    <desc lang="en">Fresh off a dominant blowout performance, Cooper Flagg and Daniel Gafford look to keep the momentum rolling as the Dallas Mavericks host the struggling Milwaukee Bucks at the American Airlines Center.</desc>
+    <desc lang="en">Superstar firepower clashes as the Dallas Mavericks host the Milwaukee Bucks at the American Airlines Center in a high-stakes regular season showdown. Will the struggling Milwaukee Bucks find a spark on the road, or can the Dallas Mavericks defend their home court and climb the standings?</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1597,7 +1523,7 @@
   <programme start="20261215010000 +0000" stop="20261215033000 +0000" channel="NBA-GoldenStateWarriors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Golden State Warriors @ Memphis Grizzlies</sub-title>
-    <desc lang="en">The Golden State Warriors travel to face the Memphis Grizzlies in a high-stakes Western Conference showdown at FedExForum. Expect intense hardwood drama as both squads battle for crucial positioning in a crowded conference standings race.</desc>
+    <desc lang="en">The Golden State Warriors hit the road to battle the Memphis Grizzlies in a high-stakes Western Conference showdown at FedExForum. Expect fierce intensity as the resilient Memphis Grizzlies look to defend their home court against a determined Golden State Warriors squad.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1632,7 +1558,7 @@
   <programme start="20261215010000 +0000" stop="20261215033000 +0000" channel="NBA-MemphisGrizzlies.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Golden State Warriors @ Memphis Grizzlies</sub-title>
-    <desc lang="en">The Golden State Warriors travel to face the Memphis Grizzlies in a high-stakes Western Conference showdown at FedExForum. Expect intense hardwood drama as both squads battle for crucial positioning in a crowded conference standings race.</desc>
+    <desc lang="en">The Golden State Warriors hit the road to battle the Memphis Grizzlies in a high-stakes Western Conference showdown at FedExForum. Expect fierce intensity as the resilient Memphis Grizzlies look to defend their home court against a determined Golden State Warriors squad.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1667,7 +1593,7 @@
   <programme start="20261215013000 +0000" stop="20261215040000 +0000" channel="NBA-NewYorkKnicks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">New York Knicks @ Houston Rockets</sub-title>
-    <desc lang="en">The red-hot Houston Rockets put their stellar winning streak on the line at home as they battle the New York Knicks in a high-octane interconference showdown at the Toyota Center.</desc>
+    <desc lang="en">The red-hot Houston Rockets put their stellar record on the line at home against the surging New York Knicks in a high-stakes cross-conference showdown. Expect fireworks as the Houston Rockets look to dominate the floor against a determined New York Knicks squad looking to make a statement on the road.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1702,7 +1628,7 @@
   <programme start="20261215013000 +0000" stop="20261215040000 +0000" channel="NBA-HoustonRockets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">New York Knicks @ Houston Rockets</sub-title>
-    <desc lang="en">The red-hot Houston Rockets put their stellar winning streak on the line at home as they battle the New York Knicks in a high-octane interconference showdown at the Toyota Center.</desc>
+    <desc lang="en">The red-hot Houston Rockets put their stellar record on the line at home against the surging New York Knicks in a high-stakes cross-conference showdown. Expect fireworks as the Houston Rockets look to dominate the floor against a determined New York Knicks squad looking to make a statement on the road.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1737,7 +1663,7 @@
   <programme start="20261215020000 +0000" stop="20261215043000 +0000" channel="NBA-AtlantaHawks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Atlanta Hawks @ Phoenix Suns</sub-title>
-    <desc lang="en">High-stakes hardwood action ignites as the Atlanta Hawks battle the Phoenix Suns in a thrilling cross-conference showdown. The surging Atlanta Hawks look to press their advantage on the road against a desperate Phoenix Suns squad fighting to climb the Western Conference ladder.</desc>
+    <desc lang="en">The Atlanta Hawks hit the road to battle the Phoenix Suns in an explosive inter-conference matchup at Mortgage Matchup Center. Can the Phoenix Suns defend home court and climb the standings against an elite Atlanta Hawks squad?</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1772,7 +1698,7 @@
   <programme start="20261215020000 +0000" stop="20261215043000 +0000" channel="NBA-PhoenixSuns.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Atlanta Hawks @ Phoenix Suns</sub-title>
-    <desc lang="en">High-stakes hardwood action ignites as the Atlanta Hawks battle the Phoenix Suns in a thrilling cross-conference showdown. The surging Atlanta Hawks look to press their advantage on the road against a desperate Phoenix Suns squad fighting to climb the Western Conference ladder.</desc>
+    <desc lang="en">The Atlanta Hawks hit the road to battle the Phoenix Suns in an explosive inter-conference matchup at Mortgage Matchup Center. Can the Phoenix Suns defend home court and climb the standings against an elite Atlanta Hawks squad?</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1807,7 +1733,7 @@
   <programme start="20261215020000 +0000" stop="20261215043000 +0000" channel="NBA-MinnesotaTimberwolves.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Minnesota Timberwolves @ Utah Jazz</sub-title>
-    <desc lang="en">Desperate to reverse their early-season struggles, the Utah Jazz return home to defend their court against the surging Minnesota Timberwolves in a high-stakes Western Conference showdown.</desc>
+    <desc lang="en">Fresh off a stunning buzzer-beating thriller, the Utah Jazz return home to the Delta Center looking to harness that momentum against the surging Minnesota Timberwolves. Driven to prove their clutch capabilities, the Utah Jazz face a monumental test as the powerhouse Minnesota Timberwolves roll into Salt Lake City seeking dominance.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1842,7 +1768,7 @@
   <programme start="20261215020000 +0000" stop="20261215043000 +0000" channel="NBA-UtahJazz.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Minnesota Timberwolves @ Utah Jazz</sub-title>
-    <desc lang="en">Desperate to reverse their early-season struggles, the Utah Jazz return home to defend their court against the surging Minnesota Timberwolves in a high-stakes Western Conference showdown.</desc>
+    <desc lang="en">Fresh off a stunning buzzer-beating thriller, the Utah Jazz return home to the Delta Center looking to harness that momentum against the surging Minnesota Timberwolves. Driven to prove their clutch capabilities, the Utah Jazz face a monumental test as the powerhouse Minnesota Timberwolves roll into Salt Lake City seeking dominance.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1877,7 +1803,7 @@
   <programme start="20261215030000 +0000" stop="20261215053000 +0000" channel="NBA-NewOrleansPelicans.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">New Orleans Pelicans @ Los Angeles Lakers</sub-title>
-    <desc lang="en">The Los Angeles Lakers host the New Orleans Pelicans at crypto.com Arena as the surging hosts look to defend their stellar home turf against a resilient visiting squad navigating a whirlwind of trade deadline buzz and roster shakeups.</desc>
+    <desc lang="en">Fueled by a fresh batch of espresso gifts from superstar guard Luka Doncic, the Los Angeles Lakers look to rebound from a tough officiating blunder when they host the struggling New Orleans Pelicans at crypto.com Arena.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1912,7 +1838,7 @@
   <programme start="20261215030000 +0000" stop="20261215053000 +0000" channel="NBA-LosAngelesLakers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">New Orleans Pelicans @ Los Angeles Lakers</sub-title>
-    <desc lang="en">The Los Angeles Lakers host the New Orleans Pelicans at crypto.com Arena as the surging hosts look to defend their stellar home turf against a resilient visiting squad navigating a whirlwind of trade deadline buzz and roster shakeups.</desc>
+    <desc lang="en">Fueled by a fresh batch of espresso gifts from superstar guard Luka Doncic, the Los Angeles Lakers look to rebound from a tough officiating blunder when they host the struggling New Orleans Pelicans at crypto.com Arena.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1947,7 +1873,7 @@
   <programme start="20261216010000 +0000" stop="20261216033000 +0000" channel="NBA-SanAntonioSpurs.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">San Antonio Spurs @ Cleveland Cavaliers</sub-title>
-    <desc lang="en">The San Antonio Spurs hit the road to clash with the Cleveland Cavaliers inside Rocket Arena as high-stakes momentum meets mounting pressure. Critics question whether the Cleveland Cavaliers have what it takes to contend, while the soaring San Antonio Spurs look to cement their elite status.</desc>
+    <desc lang="en">Sparks fly at Rocket Arena as the surging San Antonio Spurs clash with the Cleveland Cavaliers in a high-octane regular season showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1982,7 +1908,7 @@
   <programme start="20261216010000 +0000" stop="20261216033000 +0000" channel="NBA-ClevelandCavaliers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">San Antonio Spurs @ Cleveland Cavaliers</sub-title>
-    <desc lang="en">The San Antonio Spurs hit the road to clash with the Cleveland Cavaliers inside Rocket Arena as high-stakes momentum meets mounting pressure. Critics question whether the Cleveland Cavaliers have what it takes to contend, while the soaring San Antonio Spurs look to cement their elite status.</desc>
+    <desc lang="en">Sparks fly at Rocket Arena as the surging San Antonio Spurs clash with the Cleveland Cavaliers in a high-octane regular season showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2087,7 +2013,7 @@
   <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA-WashingtonWizards.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Washington Wizards @ Boston Celtics</sub-title>
-    <desc lang="en">The Boston Celtics return to TD Garden to defend their dominance against the Washington Wizards in a high-stakes clash as the hosts look to assert their championship pedigree.</desc>
+    <desc lang="en">Fresh off their glorious NBA Cup triumph, the Boston Celtics return to TD Garden to defend their turf against the Washington Wizards. Expect a high-octane battle as the surging home squad looks to channel their championship momentum into a dominant regular-season statement.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2122,7 +2048,7 @@
   <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA-BostonCeltics.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Washington Wizards @ Boston Celtics</sub-title>
-    <desc lang="en">The Boston Celtics return to TD Garden to defend their dominance against the Washington Wizards in a high-stakes clash as the hosts look to assert their championship pedigree.</desc>
+    <desc lang="en">Fresh off their glorious NBA Cup triumph, the Boston Celtics return to TD Garden to defend their turf against the Washington Wizards. Expect a high-octane battle as the surging home squad looks to channel their championship momentum into a dominant regular-season statement.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2157,7 +2083,7 @@
   <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA-LAClippers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">LA Clippers @ Charlotte Hornets</sub-title>
-    <desc lang="en">Desperate to spark some momentum at the Spectrum Center, the Charlotte Hornets look to shake off their recent struggles as they defend their home court against the visiting LA Clippers in a high-stakes cross-conference clash.</desc>
+    <desc lang="en">Struggling for momentum in the standings, the LA Clippers travel to face the Charlotte Hornets as both squads desperately look to snap recent skids and ignite their seasons.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2192,7 +2118,7 @@
   <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA-CharlotteHornets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">LA Clippers @ Charlotte Hornets</sub-title>
-    <desc lang="en">Desperate to spark some momentum at the Spectrum Center, the Charlotte Hornets look to shake off their recent struggles as they defend their home court against the visiting LA Clippers in a high-stakes cross-conference clash.</desc>
+    <desc lang="en">Struggling for momentum in the standings, the LA Clippers travel to face the Charlotte Hornets as both squads desperately look to snap recent skids and ignite their seasons.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2227,7 +2153,7 @@
   <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA-PhoenixSuns.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Phoenix Suns @ Detroit Pistons</sub-title>
-    <desc lang="en">The short-handed Detroit Pistons return to the hardwood looking to defend their home court at Little Caesars Arena against the visiting Phoenix Suns in a high-intensity cross-conference clash.</desc>
+    <desc lang="en">The high-flying Phoenix Suns head to the Motor City to test their mettle against a surging Detroit Pistons squad looking to protect their elite standing in the Eastern Conference.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2262,7 +2188,7 @@
   <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA-DetroitPistons.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Phoenix Suns @ Detroit Pistons</sub-title>
-    <desc lang="en">The short-handed Detroit Pistons return to the hardwood looking to defend their home court at Little Caesars Arena against the visiting Phoenix Suns in a high-intensity cross-conference clash.</desc>
+    <desc lang="en">The high-flying Phoenix Suns head to the Motor City to test their mettle against a surging Detroit Pistons squad looking to protect their elite standing in the Eastern Conference.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2297,7 +2223,7 @@
   <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA-GoldenStateWarriors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Golden State Warriors @ Indiana Pacers</sub-title>
-    <desc lang="en">Fresh off a blistering offensive explosion, Stephen Curry and the Golden State Warriors head into Gainbridge Fieldhouse to clash with the Indiana Pacers in a high-octane battle.</desc>
+    <desc lang="en">The Indiana Pacers return to their home court at Gainbridge Fieldhouse looking to ignite a turnaround against the visiting Golden State Warriors. Expect high-octane hardwood action as both squads battle for crucial momentum in this high-stakes interconference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2332,7 +2258,7 @@
   <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA-IndianaPacers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Golden State Warriors @ Indiana Pacers</sub-title>
-    <desc lang="en">Fresh off a blistering offensive explosion, Stephen Curry and the Golden State Warriors head into Gainbridge Fieldhouse to clash with the Indiana Pacers in a high-octane battle.</desc>
+    <desc lang="en">The Indiana Pacers return to their home court at Gainbridge Fieldhouse looking to ignite a turnaround against the visiting Golden State Warriors. Expect high-octane hardwood action as both squads battle for crucial momentum in this high-stakes interconference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2367,7 +2293,7 @@
   <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA-ClevelandCavaliers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Cleveland Cavaliers @ Orlando Magic</sub-title>
-    <desc lang="en">The Cleveland Cavaliers look to silence external critics as they battle the Orlando Magic at the Kia Center in a high-stakes Eastern Conference showdown. Orlando brings hard-nosed momentum onto their home floor, aiming to outmuscle a desperate Cleveland squad looking to ignite a turnaround.</desc>
+    <desc lang="en">High-stakes Eastern Conference drama unfolds at the Kia Center as the Orlando Magic host the Cleveland Cavaliers in a crucial regular-season battle. Both squads look to ignite momentum and climb the standings as the fierce competition heats up on the floor.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2402,7 +2328,7 @@
   <programme start="20261217000000 +0000" stop="20261217023000 +0000" channel="NBA-OrlandoMagic.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Cleveland Cavaliers @ Orlando Magic</sub-title>
-    <desc lang="en">The Cleveland Cavaliers look to silence external critics as they battle the Orlando Magic at the Kia Center in a high-stakes Eastern Conference showdown. Orlando brings hard-nosed momentum onto their home floor, aiming to outmuscle a desperate Cleveland squad looking to ignite a turnaround.</desc>
+    <desc lang="en">High-stakes Eastern Conference drama unfolds at the Kia Center as the Orlando Magic host the Cleveland Cavaliers in a crucial regular-season battle. Both squads look to ignite momentum and climb the standings as the fierce competition heats up on the floor.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2437,7 +2363,7 @@
   <programme start="20261217003000 +0000" stop="20261217030000 +0000" channel="NBA-DallasMavericks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Dallas Mavericks @ Brooklyn Nets</sub-title>
-    <desc lang="en">The Dallas Mavericks travel to face the Brooklyn Nets in a high-stakes showdown at Barclays Center as both squads look to ignite momentum amid swirling league-wide trade buzz.</desc>
+    <desc lang="en">Fierce competition ignites under the bright lights of Barclays Center as the Dallas Mavericks battle the Brooklyn Nets. Expect high-octane drama on the hardwood as both squads fight to climb the standings in a thrilling clash.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2472,7 +2398,7 @@
   <programme start="20261217003000 +0000" stop="20261217030000 +0000" channel="NBA-BrooklynNets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Dallas Mavericks @ Brooklyn Nets</sub-title>
-    <desc lang="en">The Dallas Mavericks travel to face the Brooklyn Nets in a high-stakes showdown at Barclays Center as both squads look to ignite momentum amid swirling league-wide trade buzz.</desc>
+    <desc lang="en">Fierce competition ignites under the bright lights of Barclays Center as the Dallas Mavericks battle the Brooklyn Nets. Expect high-octane drama on the hardwood as both squads fight to climb the standings in a thrilling clash.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2507,7 +2433,7 @@
   <programme start="20261217003000 +0000" stop="20261217030000 +0000" channel="NBA-SanAntonioSpurs.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">San Antonio Spurs @ Toronto Raptors</sub-title>
-    <desc lang="en">The high-flying San Antonio Spurs bring their elite momentum north to battle the Toronto Raptors inside Scotiabank Arena as they look to build on their dominant season and championship ambitions.</desc>
+    <desc lang="en">The high-flying San Antonio Spurs head north to take on the Toronto Raptors in a cross-conference clash at Scotiabank Arena. Expect a thrilling hardwood battle as the surging visitors look to overpower a gritty Toronto squad fighting to climb the Eastern Conference ladder.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2542,7 +2468,7 @@
   <programme start="20261217003000 +0000" stop="20261217030000 +0000" channel="NBA-TorontoRaptors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">San Antonio Spurs @ Toronto Raptors</sub-title>
-    <desc lang="en">The high-flying San Antonio Spurs bring their elite momentum north to battle the Toronto Raptors inside Scotiabank Arena as they look to build on their dominant season and championship ambitions.</desc>
+    <desc lang="en">The high-flying San Antonio Spurs head north to take on the Toronto Raptors in a cross-conference clash at Scotiabank Arena. Expect a thrilling hardwood battle as the surging visitors look to overpower a gritty Toronto squad fighting to climb the Eastern Conference ladder.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2577,7 +2503,7 @@
   <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA-UtahJazz.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Utah Jazz @ Chicago Bulls</sub-title>
-    <desc lang="en">The Utah Jazz hit the road to battle the Chicago Bulls inside the United Center as both squads fight to climb the standings and ignite their seasons.</desc>
+    <desc lang="en">Riding high on a dramatic buzzer-beating victory, the Utah Jazz travel to the United Center to clash with the Chicago Bulls in an explosive inter-conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2612,7 +2538,7 @@
   <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA-ChicagoBulls.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Utah Jazz @ Chicago Bulls</sub-title>
-    <desc lang="en">The Utah Jazz hit the road to battle the Chicago Bulls inside the United Center as both squads fight to climb the standings and ignite their seasons.</desc>
+    <desc lang="en">Riding high on a dramatic buzzer-beating victory, the Utah Jazz travel to the United Center to clash with the Chicago Bulls in an explosive inter-conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2647,7 +2573,7 @@
   <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA-MiamiHeat.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Miami Heat @ Memphis Grizzlies</sub-title>
-    <desc lang="en">The high-flying Miami Heat bring their surging momentum onto the road to clash with a powerhouse Memphis Grizzlies squad inside FedExForum for a thrilling cross-conference heavyweight battle.</desc>
+    <desc lang="en">The Miami Heat bring a surging win streak into enemy territory to clash with the Memphis Grizzlies in a high-voltage interconference battle. Expect pure fireworks at FedExForum as two of the league's sharpest contenders collide with serious momentum on the line.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2682,7 +2608,7 @@
   <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA-MemphisGrizzlies.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Miami Heat @ Memphis Grizzlies</sub-title>
-    <desc lang="en">The high-flying Miami Heat bring their surging momentum onto the road to clash with a powerhouse Memphis Grizzlies squad inside FedExForum for a thrilling cross-conference heavyweight battle.</desc>
+    <desc lang="en">The Miami Heat bring a surging win streak into enemy territory to clash with the Memphis Grizzlies in a high-voltage interconference battle. Expect pure fireworks at FedExForum as two of the league's sharpest contenders collide with serious momentum on the line.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2717,7 +2643,7 @@
   <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA-NewYorkKnicks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">New York Knicks @ New Orleans Pelicans</sub-title>
-    <desc lang="en">High-stakes trade rumors swirl as the New York Knicks travel to take on the New Orleans Pelicans inside the Smoothie King Center. The surging New York Knicks look to pad their winning record against a desperate New Orleans Pelicans squad navigating a turbulent season.</desc>
+    <desc lang="en">The New York Knicks travel south to face the New Orleans Pelicans in a high-stakes regular season showdown at the Smoothie King Center. The New Orleans Pelicans look to halt a lingering skid and find their rhythm as the surging New York Knicks arrive for a thrilling cross-conference battle.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2752,7 +2678,7 @@
   <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA-NewOrleansPelicans.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">New York Knicks @ New Orleans Pelicans</sub-title>
-    <desc lang="en">High-stakes trade rumors swirl as the New York Knicks travel to take on the New Orleans Pelicans inside the Smoothie King Center. The surging New York Knicks look to pad their winning record against a desperate New Orleans Pelicans squad navigating a turbulent season.</desc>
+    <desc lang="en">The New York Knicks travel south to face the New Orleans Pelicans in a high-stakes regular season showdown at the Smoothie King Center. The New Orleans Pelicans look to halt a lingering skid and find their rhythm as the surging New York Knicks arrive for a thrilling cross-conference battle.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2787,7 +2713,7 @@
   <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA-SacramentoKings.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Sacramento Kings @ Oklahoma City Thunder</sub-title>
-    <desc lang="en">Fresh off a stunning comeback win, Darius Acuff Jr. leads the Sacramento Kings into the Paycom Center to take on the Oklahoma City Thunder in a high-stakes NBA regular season battle.</desc>
+    <desc lang="en">The Oklahoma City Thunder look to ignite their home crowd and defend their turf at the Paycom Center as they battle the struggling Sacramento Kings in a high-stakes Western Conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2822,7 +2748,7 @@
   <programme start="20261217010000 +0000" stop="20261217033000 +0000" channel="NBA-OklahomaCityThunder.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Sacramento Kings @ Oklahoma City Thunder</sub-title>
-    <desc lang="en">Fresh off a stunning comeback win, Darius Acuff Jr. leads the Sacramento Kings into the Paycom Center to take on the Oklahoma City Thunder in a high-stakes NBA regular season battle.</desc>
+    <desc lang="en">The Oklahoma City Thunder look to ignite their home crowd and defend their turf at the Paycom Center as they battle the struggling Sacramento Kings in a high-stakes Western Conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2857,7 +2783,7 @@
   <programme start="20261217013000 +0000" stop="20261217040000 +0000" channel="NBA-MilwaukeeBucks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Milwaukee Bucks @ Houston Rockets</sub-title>
-    <desc lang="en">Powered by the unstoppable scoring of Kevin Durant and the stellar play of Alperen Sengun, the Houston Rockets put their surging seven-game winning streak on the line against the struggling Milwaukee Bucks at the Toyota Center.</desc>
+    <desc lang="en">The high-flying Houston Rockets host the struggling Milwaukee Bucks at the Toyota Center for an intense cross-conference battle. The surging Western Conference contenders look to overpower a gritty Milwaukee Bucks squad desperate to spark a turnaround.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2892,7 +2818,7 @@
   <programme start="20261217013000 +0000" stop="20261217040000 +0000" channel="NBA-HoustonRockets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Milwaukee Bucks @ Houston Rockets</sub-title>
-    <desc lang="en">Powered by the unstoppable scoring of Kevin Durant and the stellar play of Alperen Sengun, the Houston Rockets put their surging seven-game winning streak on the line against the struggling Milwaukee Bucks at the Toyota Center.</desc>
+    <desc lang="en">The high-flying Houston Rockets host the struggling Milwaukee Bucks at the Toyota Center for an intense cross-conference battle. The surging Western Conference contenders look to overpower a gritty Milwaukee Bucks squad desperate to spark a turnaround.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2927,7 +2853,7 @@
   <programme start="20261217023000 +0000" stop="20261217050000 +0000" channel="NBA-LosAngelesLakers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Los Angeles Lakers @ Minnesota Timberwolves</sub-title>
-    <desc lang="en">Seeking redemption after a stinging late-game collapse, the Los Angeles Lakers hit the road to battle a powerhouse Minnesota Timberwolves squad at the Target Center in a high-stakes Western Conference showdown.</desc>
+    <desc lang="en">Reeling from a controversial late-game loss, superstar guard Luka Doncic and the Los Angeles Lakers look to bounce back against Anthony Edwards and a surging Minnesota Timberwolves squad in a blockbuster Western Conference clash.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2962,7 +2888,7 @@
   <programme start="20261217023000 +0000" stop="20261217050000 +0000" channel="NBA-MinnesotaTimberwolves.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Los Angeles Lakers @ Minnesota Timberwolves</sub-title>
-    <desc lang="en">Seeking redemption after a stinging late-game collapse, the Los Angeles Lakers hit the road to battle a powerhouse Minnesota Timberwolves squad at the Target Center in a high-stakes Western Conference showdown.</desc>
+    <desc lang="en">Reeling from a controversial late-game loss, superstar guard Luka Doncic and the Los Angeles Lakers look to bounce back against Anthony Edwards and a surging Minnesota Timberwolves squad in a blockbuster Western Conference clash.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2997,7 +2923,7 @@
   <programme start="20261218000000 +0000" stop="20261218023000 +0000" channel="NBA-PortlandTrailBlazers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Portland Trail Blazers @ Indiana Pacers</sub-title>
-    <desc lang="en">The Portland Trail Blazers hit the road to Gainbridge Fieldhouse looking to bounce back against the Indiana Pacers in high-octane NBA regular season action.</desc>
+    <desc lang="en">Fierce hardwood action unfolds at Gainbridge Fieldhouse as the Indiana Pacers host the Portland Trail Blazers in a high-stakes cross-conference battle. Expect an intense showdown as both squads clash on the court in pursuit of crucial momentum.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3032,7 +2958,7 @@
   <programme start="20261218000000 +0000" stop="20261218023000 +0000" channel="NBA-IndianaPacers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Portland Trail Blazers @ Indiana Pacers</sub-title>
-    <desc lang="en">The Portland Trail Blazers hit the road to Gainbridge Fieldhouse looking to bounce back against the Indiana Pacers in high-octane NBA regular season action.</desc>
+    <desc lang="en">Fierce hardwood action unfolds at Gainbridge Fieldhouse as the Indiana Pacers host the Portland Trail Blazers in a high-stakes cross-conference battle. Expect an intense showdown as both squads clash on the court in pursuit of crucial momentum.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3067,7 +2993,7 @@
   <programme start="20261218000000 +0000" stop="20261218023000 +0000" channel="NBA-DallasMavericks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Dallas Mavericks @ Philadelphia 76ers</sub-title>
-    <desc lang="en">Looking to bounce back from a tough offensive slump, the Philadelphia 76ers return home to host the Dallas Mavericks at Xfinity Mobile Arena. The Eastern Conference frontrunners look to recapture their dominant form against a talented Dallas squad in this high-stakes interconference battle.</desc>
+    <desc lang="en">The top-seeded Philadelphia 76ers host the Dallas Mavericks in a high-stakes cross-conference showdown at Xfinity Mobile Arena. The surging Philadelphia 76ers look to defend their home court against a resilient Dallas Mavericks squad navigating a tough injury report.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3102,7 +3028,7 @@
   <programme start="20261218000000 +0000" stop="20261218023000 +0000" channel="NBA-Philadelphia76ers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Dallas Mavericks @ Philadelphia 76ers</sub-title>
-    <desc lang="en">Looking to bounce back from a tough offensive slump, the Philadelphia 76ers return home to host the Dallas Mavericks at Xfinity Mobile Arena. The Eastern Conference frontrunners look to recapture their dominant form against a talented Dallas squad in this high-stakes interconference battle.</desc>
+    <desc lang="en">The top-seeded Philadelphia 76ers host the Dallas Mavericks in a high-stakes cross-conference showdown at Xfinity Mobile Arena. The surging Philadelphia 76ers look to defend their home court against a resilient Dallas Mavericks squad navigating a tough injury report.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3137,7 +3063,7 @@
   <programme start="20261218020000 +0000" stop="20261218043000 +0000" channel="NBA-AtlantaHawks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Atlanta Hawks @ Denver Nuggets</sub-title>
-    <desc lang="en">The Denver Nuggets look to bounce back on home hardwood as they welcome the Atlanta Hawks to Ball Arena for a high-octane cross-conference showdown. The surging Atlanta Hawks aim to prove their elite Eastern Conference standing against a hungry Denver Nuggets squad desperate to regain momentum.</desc>
+    <desc lang="en">High-flying action hits Ball Arena as the Atlanta Hawks take their high-powered fifth-place Eastern Conference squad on the road to battle the Denver Nuggets in a thrilling inter-conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3172,7 +3098,7 @@
   <programme start="20261218020000 +0000" stop="20261218043000 +0000" channel="NBA-DenverNuggets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Atlanta Hawks @ Denver Nuggets</sub-title>
-    <desc lang="en">The Denver Nuggets look to bounce back on home hardwood as they welcome the Atlanta Hawks to Ball Arena for a high-octane cross-conference showdown. The surging Atlanta Hawks aim to prove their elite Eastern Conference standing against a hungry Denver Nuggets squad desperate to regain momentum.</desc>
+    <desc lang="en">High-flying action hits Ball Arena as the Atlanta Hawks take their high-powered fifth-place Eastern Conference squad on the road to battle the Denver Nuggets in a thrilling inter-conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3207,7 +3133,7 @@
   <programme start="20261219000000 +0000" stop="20261219023000 +0000" channel="NBA-OklahomaCityThunder.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Oklahoma City Thunder @ Charlotte Hornets</sub-title>
-    <desc lang="en">Fresh off a dominant victory, Shai Gilgeous-Alexander and the Oklahoma City Thunder look to keep rolling as they travel to face the Charlotte Hornets at the Spectrum Center.</desc>
+    <desc lang="en">The Oklahoma City Thunder travel to the Spectrum Center to battle the Charlotte Hornets in a high-stakes cross-conference clash. Desperate to climb the standings, the struggling Charlotte Hornets look to defend home court against an Oklahoma City Thunder squad seeking momentum.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3242,7 +3168,7 @@
   <programme start="20261219000000 +0000" stop="20261219023000 +0000" channel="NBA-CharlotteHornets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Oklahoma City Thunder @ Charlotte Hornets</sub-title>
-    <desc lang="en">Fresh off a dominant victory, Shai Gilgeous-Alexander and the Oklahoma City Thunder look to keep rolling as they travel to face the Charlotte Hornets at the Spectrum Center.</desc>
+    <desc lang="en">The Oklahoma City Thunder travel to the Spectrum Center to battle the Charlotte Hornets in a high-stakes cross-conference clash. Desperate to climb the standings, the struggling Charlotte Hornets look to defend home court against an Oklahoma City Thunder squad seeking momentum.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3254,76 +3180,6 @@
     <keyword lang="en">Charlotte Hornets</keyword>
     <keyword lang="en">Spectrum Center</keyword>
     <keyword lang="en">Charlotte</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219000000 +0000" stop="20261219023000 +0000" channel="NBA-LAClippers.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">LA Clippers @ Miami Heat</sub-title>
-    <desc lang="en">The surging Miami Heat return to their home floor riding a wave of momentum to defend their elite Eastern Conference standing against a struggling LA Clippers squad desperately fighting to reverse their fortunes on the road.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">LA Clippers</keyword>
-    <keyword lang="en">Miami Heat</keyword>
-    <keyword lang="en">Kaseya Center</keyword>
-    <keyword lang="en">Miami</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219000000 +0000" stop="20261219023000 +0000" channel="NBA-MiamiHeat.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">LA Clippers @ Miami Heat</sub-title>
-    <desc lang="en">The surging Miami Heat return to their home floor riding a wave of momentum to defend their elite Eastern Conference standing against a struggling LA Clippers squad desperately fighting to reverse their fortunes on the road.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">LA Clippers</keyword>
-    <keyword lang="en">Miami Heat</keyword>
-    <keyword lang="en">Kaseya Center</keyword>
-    <keyword lang="en">Miami</keyword>
     <language>English</language>
     <length units="minutes">150</length>
     <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
@@ -3414,10 +3270,80 @@
       <value>2/5</value>
     </star-rating>
   </programme>
+  <programme start="20261219000000 +0000" stop="20261219023000 +0000" channel="NBA-GoldenStateWarriors.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Golden State Warriors @ Toronto Raptors</sub-title>
+    <desc lang="en">The Toronto Raptors look to defend their home court at Scotiabank Arena as they clash with the Golden State Warriors in an electrifying inter-conference showdown. Expect high-octane drama and relentless hardwood action as both squads battle for crucial positioning.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Golden State Warriors</keyword>
+    <keyword lang="en">Toronto Raptors</keyword>
+    <keyword lang="en">Scotiabank Arena</keyword>
+    <keyword lang="en">Toronto</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>CA</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219023000 +0000" channel="NBA-TorontoRaptors.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Golden State Warriors @ Toronto Raptors</sub-title>
+    <desc lang="en">The Toronto Raptors look to defend their home court at Scotiabank Arena as they clash with the Golden State Warriors in an electrifying inter-conference showdown. Expect high-octane drama and relentless hardwood action as both squads battle for crucial positioning.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Golden State Warriors</keyword>
+    <keyword lang="en">Toronto Raptors</keyword>
+    <keyword lang="en">Scotiabank Arena</keyword>
+    <keyword lang="en">Toronto</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>CA</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
   <programme start="20261219003000 +0000" stop="20261219030000 +0000" channel="NBA-UtahJazz.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Utah Jazz @ Boston Celtics</sub-title>
-    <desc lang="en">Fresh off their high-stakes battle in the NBA Cup Final, the Boston Celtics return to home hardwood to defend TD Garden against the visiting Utah Jazz in an electrifying regular-season showdown.</desc>
+    <desc lang="en">Fresh off a thrilling tournament triumph, the Boston Celtics bring their championship pedigree home to TD Garden to defend their turf against the visiting Utah Jazz. Expect high-octane hardwood drama as the battle-tested Boston Celtics look to showcase their elite dominance against a hungry Utah Jazz squad.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3452,7 +3378,7 @@
   <programme start="20261219003000 +0000" stop="20261219030000 +0000" channel="NBA-BostonCeltics.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Utah Jazz @ Boston Celtics</sub-title>
-    <desc lang="en">Fresh off their high-stakes battle in the NBA Cup Final, the Boston Celtics return to home hardwood to defend TD Garden against the visiting Utah Jazz in an electrifying regular-season showdown.</desc>
+    <desc lang="en">Fresh off a thrilling tournament triumph, the Boston Celtics bring their championship pedigree home to TD Garden to defend their turf against the visiting Utah Jazz. Expect high-octane hardwood drama as the battle-tested Boston Celtics look to showcase their elite dominance against a hungry Utah Jazz squad.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3557,7 +3483,7 @@
   <programme start="20261219003000 +0000" stop="20261219030000 +0000" channel="NBA-ClevelandCavaliers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Cleveland Cavaliers @ Detroit Pistons</sub-title>
-    <desc lang="en">Cleveland Cavaliers seeks to silence mounting criticism and turn their season around as they travel to face the high-flying Detroit Pistons inside Little Caesars Arena for an intense Eastern Conference clash.</desc>
+    <desc lang="en">High-flying Eastern Conference contenders collide as the Detroit Pistons host the Cleveland Cavaliers at Little Caesars Arena, with the surging hosts looking to defend their elite home dominance. Cleveland arrives under intense scrutiny, desperate to silence critics and prove they are legitimate threats in a fiercely competitive playoff race.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3592,7 +3518,7 @@
   <programme start="20261219003000 +0000" stop="20261219030000 +0000" channel="NBA-DetroitPistons.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Cleveland Cavaliers @ Detroit Pistons</sub-title>
-    <desc lang="en">Cleveland Cavaliers seeks to silence mounting criticism and turn their season around as they travel to face the high-flying Detroit Pistons inside Little Caesars Arena for an intense Eastern Conference clash.</desc>
+    <desc lang="en">High-flying Eastern Conference contenders collide as the Detroit Pistons host the Cleveland Cavaliers at Little Caesars Arena, with the surging hosts looking to defend their elite home dominance. Cleveland arrives under intense scrutiny, desperate to silence critics and prove they are legitimate threats in a fiercely competitive playoff race.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3624,10 +3550,10 @@
       <value>2/5</value>
     </star-rating>
   </programme>
-  <programme start="20261219003000 +0000" stop="20261219030000 +0000" channel="NBA-GoldenStateWarriors.us">
+  <programme start="20261219010000 +0000" stop="20261219033000 +0000" channel="NBA-LAClippers.us">
     <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Golden State Warriors @ Toronto Raptors</sub-title>
-    <desc lang="en">Fresh off an explosive high-scoring victory where Stephen Curry dazzled with 23 points, the Golden State Warriors cross the border to battle the Toronto Raptors in a high-octane cross-conference showdown at Scotiabank Arena.</desc>
+    <sub-title lang="en">LA Clippers @ Miami Heat</sub-title>
+    <desc lang="en">The red-hot Miami Heat bring their fierce home win streak to the floor as they clash with the struggling LA Clippers at Kaseya Center. Expect high-stakes drama as the surging Eastern Conference contenders look to protect their turf against a visiting squad desperate to flip the script.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3635,14 +3561,14 @@
     <category lang="en">Basketball</category>
     <category lang="en">NBA</category>
     <category lang="en">HD</category>
-    <keyword lang="en">Golden State Warriors</keyword>
-    <keyword lang="en">Toronto Raptors</keyword>
-    <keyword lang="en">Scotiabank Arena</keyword>
-    <keyword lang="en">Toronto</keyword>
+    <keyword lang="en">LA Clippers</keyword>
+    <keyword lang="en">Miami Heat</keyword>
+    <keyword lang="en">Kaseya Center</keyword>
+    <keyword lang="en">Miami</keyword>
     <language>English</language>
     <length units="minutes">150</length>
     <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>CA</country>
+    <country>US</country>
     <video>
       <present>yes</present>
       <colour>yes</colour>
@@ -3659,10 +3585,10 @@
       <value>2/5</value>
     </star-rating>
   </programme>
-  <programme start="20261219003000 +0000" stop="20261219030000 +0000" channel="NBA-TorontoRaptors.us">
+  <programme start="20261219010000 +0000" stop="20261219033000 +0000" channel="NBA-MiamiHeat.us">
     <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Golden State Warriors @ Toronto Raptors</sub-title>
-    <desc lang="en">Fresh off an explosive high-scoring victory where Stephen Curry dazzled with 23 points, the Golden State Warriors cross the border to battle the Toronto Raptors in a high-octane cross-conference showdown at Scotiabank Arena.</desc>
+    <sub-title lang="en">LA Clippers @ Miami Heat</sub-title>
+    <desc lang="en">The red-hot Miami Heat bring their fierce home win streak to the floor as they clash with the struggling LA Clippers at Kaseya Center. Expect high-stakes drama as the surging Eastern Conference contenders look to protect their turf against a visiting squad desperate to flip the script.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3670,14 +3596,14 @@
     <category lang="en">Basketball</category>
     <category lang="en">NBA</category>
     <category lang="en">HD</category>
-    <keyword lang="en">Golden State Warriors</keyword>
-    <keyword lang="en">Toronto Raptors</keyword>
-    <keyword lang="en">Scotiabank Arena</keyword>
-    <keyword lang="en">Toronto</keyword>
+    <keyword lang="en">LA Clippers</keyword>
+    <keyword lang="en">Miami Heat</keyword>
+    <keyword lang="en">Kaseya Center</keyword>
+    <keyword lang="en">Miami</keyword>
     <language>English</language>
     <length units="minutes">150</length>
     <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>CA</country>
+    <country>US</country>
     <video>
       <present>yes</present>
       <colour>yes</colour>
@@ -3697,7 +3623,7 @@
   <programme start="20261219010000 +0000" stop="20261219033000 +0000" channel="NBA-HoustonRockets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Houston Rockets @ Memphis Grizzlies</sub-title>
-    <desc lang="en">Riding a sizzling seven-game winning streak fueled by Kevin Durant and Alperen Sengun, the Houston Rockets clash with the Memphis Grizzlies in a high-voltage Western Conference showdown at FedExForum.</desc>
+    <desc lang="en">High-flying Western Conference power collides at FedExForum as the Houston Rockets bring their scorching streak into enemy territory to battle the surging Memphis Grizzlies in a high-stakes heavyweight showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3732,7 +3658,7 @@
   <programme start="20261219010000 +0000" stop="20261219033000 +0000" channel="NBA-MemphisGrizzlies.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Houston Rockets @ Memphis Grizzlies</sub-title>
-    <desc lang="en">Riding a sizzling seven-game winning streak fueled by Kevin Durant and Alperen Sengun, the Houston Rockets clash with the Memphis Grizzlies in a high-voltage Western Conference showdown at FedExForum.</desc>
+    <desc lang="en">High-flying Western Conference power collides at FedExForum as the Houston Rockets bring their scorching streak into enemy territory to battle the surging Memphis Grizzlies in a high-stakes heavyweight showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3837,7 +3763,7 @@
   <programme start="20261219010000 +0000" stop="20261219033000 +0000" channel="NBA-LosAngelesLakers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Los Angeles Lakers @ Minnesota Timberwolves</sub-title>
-    <desc lang="en">Desperate to bounce back from a crushing late-game collapse, the Los Angeles Lakers hit the road to test their grit against the high-flying Minnesota Timberwolves in a high-stakes Western Conference showdown at the Target Center.</desc>
+    <desc lang="en">The Los Angeles Lakers look to bounce back from a tough referee-marred loss as superstar guard Luka Doncic leads his squad into a high-stakes clash against the Minnesota Timberwolves at the Target Center.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3872,7 +3798,7 @@
   <programme start="20261219010000 +0000" stop="20261219033000 +0000" channel="NBA-MinnesotaTimberwolves.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Los Angeles Lakers @ Minnesota Timberwolves</sub-title>
-    <desc lang="en">Desperate to bounce back from a crushing late-game collapse, the Los Angeles Lakers hit the road to test their grit against the high-flying Minnesota Timberwolves in a high-stakes Western Conference showdown at the Target Center.</desc>
+    <desc lang="en">The Los Angeles Lakers look to bounce back from a tough referee-marred loss as superstar guard Luka Doncic leads his squad into a high-stakes clash against the Minnesota Timberwolves at the Target Center.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3907,7 +3833,7 @@
   <programme start="20261219010000 +0000" stop="20261219033000 +0000" channel="NBA-SacramentoKings.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Sacramento Kings @ New Orleans Pelicans</sub-title>
-    <desc lang="en">The New Orleans Pelicans host the Sacramento Kings at the Smoothie King Center as trade winds swirl around the franchise following a blockbuster deal with Brooklyn. Trey Murphy III looks to seize a major opportunity for the New Orleans Pelicans against a hungry Sacramento Kings squad.</desc>
+    <desc lang="en">The New Orleans Pelicans look to snap a painful three-game skid inside the Smoothie King Center as they host the struggling Sacramento Kings in a desperate battle to climb out of the Western Conference cellar.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3942,7 +3868,7 @@
   <programme start="20261219010000 +0000" stop="20261219033000 +0000" channel="NBA-NewOrleansPelicans.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Sacramento Kings @ New Orleans Pelicans</sub-title>
-    <desc lang="en">The New Orleans Pelicans host the Sacramento Kings at the Smoothie King Center as trade winds swirl around the franchise following a blockbuster deal with Brooklyn. Trey Murphy III looks to seize a major opportunity for the New Orleans Pelicans against a hungry Sacramento Kings squad.</desc>
+    <desc lang="en">The New Orleans Pelicans look to snap a painful three-game skid inside the Smoothie King Center as they host the struggling Sacramento Kings in a desperate battle to climb out of the Western Conference cellar.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3977,7 +3903,7 @@
   <programme start="20261219010000 +0000" stop="20261219033000 +0000" channel="NBA-ChicagoBulls.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Chicago Bulls @ San Antonio Spurs</sub-title>
-    <desc lang="en">The high-flying San Antonio Spurs return to the hardwood at Frost Bank Center looking to settle unfinished business as they host the Chicago Bulls in an electric cross-conference showdown.</desc>
+    <desc lang="en">The surging San Antonio Spurs return to their home floor seeking dominance, while the struggling Chicago Bulls look to pull off a massive road upset in this high-stakes inter-conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4012,7 +3938,7 @@
   <programme start="20261219010000 +0000" stop="20261219033000 +0000" channel="NBA-SanAntonioSpurs.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Chicago Bulls @ San Antonio Spurs</sub-title>
-    <desc lang="en">The high-flying San Antonio Spurs return to the hardwood at Frost Bank Center looking to settle unfinished business as they host the Chicago Bulls in an electric cross-conference showdown.</desc>
+    <desc lang="en">The surging San Antonio Spurs return to their home floor seeking dominance, while the struggling Chicago Bulls look to pull off a massive road upset in this high-stakes inter-conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4047,7 +3973,7 @@
   <programme start="20261219230000 +0000" stop="20261220013000 +0000" channel="NBA-PortlandTrailBlazers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Portland Trail Blazers @ Charlotte Hornets</sub-title>
-    <desc lang="en">The Portland Trail Blazers look to bounce back from a tough defeat as they hit the road to battle the Charlotte Hornets inside the Spectrum Center.</desc>
+    <desc lang="en">Desperate to snap a skid, the Charlotte Hornets look to ignite their offense on their home court against the surging Portland Trail Blazers in a high-stakes cross-conference clash at Spectrum Center.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4082,7 +4008,7 @@
   <programme start="20261219230000 +0000" stop="20261220013000 +0000" channel="NBA-CharlotteHornets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Portland Trail Blazers @ Charlotte Hornets</sub-title>
-    <desc lang="en">The Portland Trail Blazers look to bounce back from a tough defeat as they hit the road to battle the Charlotte Hornets inside the Spectrum Center.</desc>
+    <desc lang="en">Desperate to snap a skid, the Charlotte Hornets look to ignite their offense on their home court against the surging Portland Trail Blazers in a high-stakes cross-conference clash at Spectrum Center.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4117,7 +4043,7 @@
   <programme start="20261220000000 +0000" stop="20261220023000 +0000" channel="NBA-OrlandoMagic.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Orlando Magic @ Atlanta Hawks</sub-title>
-    <desc lang="en">The Orlando Magic look to bounce back on the road as they clash with the Atlanta Hawks in a high-stakes Eastern Conference showdown at State Farm Arena.</desc>
+    <desc lang="en">The Orlando Magic put their road win streak on the line as they travel to take on the Atlanta Hawks in a high-stakes Eastern Conference clash at State Farm Arena.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4152,7 +4078,7 @@
   <programme start="20261220000000 +0000" stop="20261220023000 +0000" channel="NBA-AtlantaHawks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Orlando Magic @ Atlanta Hawks</sub-title>
-    <desc lang="en">The Orlando Magic look to bounce back on the road as they clash with the Atlanta Hawks in a high-stakes Eastern Conference showdown at State Farm Arena.</desc>
+    <desc lang="en">The Orlando Magic put their road win streak on the line as they travel to take on the Atlanta Hawks in a high-stakes Eastern Conference clash at State Farm Arena.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4187,7 +4113,7 @@
   <programme start="20261220010000 +0000" stop="20261220033000 +0000" channel="NBA-ChicagoBulls.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Chicago Bulls @ Dallas Mavericks</sub-title>
-    <desc lang="en">Riding the stellar momentum of Cooper Flagg and Daniel Gafford after a dominant victory, the Dallas Mavericks return home to defend their court against the Chicago Bulls in an explosive matchup.</desc>
+    <desc lang="en">Kyrie Irving battles through a thumb fracture as the Dallas Mavericks host the Chicago Bulls in an explosive cross-conference showdown at American Airlines Center.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4222,7 +4148,7 @@
   <programme start="20261220010000 +0000" stop="20261220033000 +0000" channel="NBA-DallasMavericks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Chicago Bulls @ Dallas Mavericks</sub-title>
-    <desc lang="en">Riding the stellar momentum of Cooper Flagg and Daniel Gafford after a dominant victory, the Dallas Mavericks return home to defend their court against the Chicago Bulls in an explosive matchup.</desc>
+    <desc lang="en">Kyrie Irving battles through a thumb fracture as the Dallas Mavericks host the Chicago Bulls in an explosive cross-conference showdown at American Airlines Center.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4257,7 +4183,7 @@
   <programme start="20261220020000 +0000" stop="20261220043000 +0000" channel="NBA-LosAngelesLakers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Los Angeles Lakers @ Denver Nuggets</sub-title>
-    <desc lang="en">Stung by a crushing late-game collapse, the Los Angeles Lakers look to rebound on the road as they battle the Denver Nuggets inside a high-stakes Western Conference showdown at Ball Arena.</desc>
+    <desc lang="en">Superstar guard Luka Doncic brings holiday cheer to Ball Arena as the Los Angeles Lakers look to bounce back against the Denver Nuggets in a high-stakes clash.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4292,7 +4218,7 @@
   <programme start="20261220020000 +0000" stop="20261220043000 +0000" channel="NBA-DenverNuggets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Los Angeles Lakers @ Denver Nuggets</sub-title>
-    <desc lang="en">Stung by a crushing late-game collapse, the Los Angeles Lakers look to rebound on the road as they battle the Denver Nuggets inside a high-stakes Western Conference showdown at Ball Arena.</desc>
+    <desc lang="en">Superstar guard Luka Doncic brings holiday cheer to Ball Arena as the Los Angeles Lakers look to bounce back against the Denver Nuggets in a high-stakes clash.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4397,7 +4323,7 @@
   <programme start="20261220203000 +0000" stop="20261220230000 +0000" channel="NBA-HoustonRockets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Houston Rockets @ Toronto Raptors</sub-title>
-    <desc lang="en">Carrying a blistering seven-game winning streak into Scotiabank Arena, Kevin Durant and the Houston Rockets put their momentum on the line against Scottie Barnes and the Toronto Raptors. Expect an electric battle as the surging visitors look to dominate the hardwood against a resilient Toronto squad.</desc>
+    <desc lang="en">Riding a blistering seven-game winning streak powered by stellar performances from Kevin Durant and Alperen Sengun, the Houston Rockets travel north to take on the Toronto Raptors at Scotiabank Arena as the surging Western Conference powerhouse looks to keep rolling against the home squad.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4432,7 +4358,7 @@
   <programme start="20261220203000 +0000" stop="20261220230000 +0000" channel="NBA-TorontoRaptors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Houston Rockets @ Toronto Raptors</sub-title>
-    <desc lang="en">Carrying a blistering seven-game winning streak into Scotiabank Arena, Kevin Durant and the Houston Rockets put their momentum on the line against Scottie Barnes and the Toronto Raptors. Expect an electric battle as the surging visitors look to dominate the hardwood against a resilient Toronto squad.</desc>
+    <desc lang="en">Riding a blistering seven-game winning streak powered by stellar performances from Kevin Durant and Alperen Sengun, the Houston Rockets travel north to take on the Toronto Raptors at Scotiabank Arena as the surging Western Conference powerhouse looks to keep rolling against the home squad.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4467,7 +4393,7 @@
   <programme start="20261220210000 +0000" stop="20261220233000 +0000" channel="NBA-PhoenixSuns.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Phoenix Suns @ Memphis Grizzlies</sub-title>
-    <desc lang="en">The Memphis Grizzlies look to defend their turf at FedExForum against the Phoenix Suns in a high-octane Western Conference showdown. High stakes collide as the surging Memphis Grizzlies battle to climb the standings against a hungry Phoenix Suns squad.</desc>
+    <desc lang="en">The surging Memphis Grizzlies return to the FedExForum to defend their home court against a desperate Phoenix Suns squad fighting to climb back into the Western Conference playoff picture.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4502,7 +4428,7 @@
   <programme start="20261220210000 +0000" stop="20261220233000 +0000" channel="NBA-MemphisGrizzlies.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Phoenix Suns @ Memphis Grizzlies</sub-title>
-    <desc lang="en">The Memphis Grizzlies look to defend their turf at FedExForum against the Phoenix Suns in a high-octane Western Conference showdown. High stakes collide as the surging Memphis Grizzlies battle to climb the standings against a hungry Phoenix Suns squad.</desc>
+    <desc lang="en">The surging Memphis Grizzlies return to the FedExForum to defend their home court against a desperate Phoenix Suns squad fighting to climb back into the Western Conference playoff picture.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4537,7 +4463,7 @@
   <programme start="20261220230000 +0000" stop="20261221013000 +0000" channel="NBA-UtahJazz.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Utah Jazz @ Cleveland Cavaliers</sub-title>
-    <desc lang="en">Ignited by recent trade murmurs and heavy criticism over their commitment to winning, the Cleveland Cavaliers look to silence the noise on their home floor against the Utah Jazz.</desc>
+    <desc lang="en">Fierce competition takes center stage as the Cleveland Cavaliers host the Utah Jazz at Rocket Arena. The struggling Cleveland Cavaliers look to silence external critics questioning their commitment to winning as they clash with a surging Utah Jazz squad.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4572,7 +4498,7 @@
   <programme start="20261220230000 +0000" stop="20261221013000 +0000" channel="NBA-ClevelandCavaliers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Utah Jazz @ Cleveland Cavaliers</sub-title>
-    <desc lang="en">Ignited by recent trade murmurs and heavy criticism over their commitment to winning, the Cleveland Cavaliers look to silence the noise on their home floor against the Utah Jazz.</desc>
+    <desc lang="en">Fierce competition takes center stage as the Cleveland Cavaliers host the Utah Jazz at Rocket Arena. The struggling Cleveland Cavaliers look to silence external critics questioning their commitment to winning as they clash with a surging Utah Jazz squad.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4607,7 +4533,7 @@
   <programme start="20261220230000 +0000" stop="20261221013000 +0000" channel="NBA-SacramentoKings.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Sacramento Kings @ Miami Heat</sub-title>
-    <desc lang="en">Buoyed by a thrilling comeback win, Darius Acuff Jr. and the Sacramento Kings look to ride that momentum into South Florida to shock the formidable Miami Heat at Kaseya Center.</desc>
+    <desc lang="en">The red-hot Miami Heat put their impressive winning streak on the line at home against the struggling Sacramento Kings in an intriguing cross-conference clash. Third-place Miami looks to dominate the Kaseya Center against a desperate Sacramento squad searching for a major spark.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4642,7 +4568,7 @@
   <programme start="20261220230000 +0000" stop="20261221013000 +0000" channel="NBA-MiamiHeat.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Sacramento Kings @ Miami Heat</sub-title>
-    <desc lang="en">Buoyed by a thrilling comeback win, Darius Acuff Jr. and the Sacramento Kings look to ride that momentum into South Florida to shock the formidable Miami Heat at Kaseya Center.</desc>
+    <desc lang="en">The red-hot Miami Heat put their impressive winning streak on the line at home against the struggling Sacramento Kings in an intriguing cross-conference clash. Third-place Miami looks to dominate the Kaseya Center against a desperate Sacramento squad searching for a major spark.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4677,7 +4603,7 @@
   <programme start="20261221000000 +0000" stop="20261221023000 +0000" channel="NBA-OklahomaCityThunder.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Oklahoma City Thunder @ Atlanta Hawks</sub-title>
-    <desc lang="en">High-flying action hits the hardwood as the Atlanta Hawks defend their home court against the Oklahoma City Thunder, fueled by the brilliant scoring prowess of Shai Gilgeous-Alexander looking to extend their momentum.</desc>
+    <desc lang="en">The high-flying Atlanta Hawks look to defend their turf against the Oklahoma City Thunder in an explosive cross-conference showdown at State Farm Arena.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4712,7 +4638,7 @@
   <programme start="20261221000000 +0000" stop="20261221023000 +0000" channel="NBA-AtlantaHawks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Oklahoma City Thunder @ Atlanta Hawks</sub-title>
-    <desc lang="en">High-flying action hits the hardwood as the Atlanta Hawks defend their home court against the Oklahoma City Thunder, fueled by the brilliant scoring prowess of Shai Gilgeous-Alexander looking to extend their momentum.</desc>
+    <desc lang="en">The high-flying Atlanta Hawks look to defend their turf against the Oklahoma City Thunder in an explosive cross-conference showdown at State Farm Arena.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4747,7 +4673,7 @@
   <programme start="20261221000000 +0000" stop="20261221023000 +0000" channel="NBA-SanAntonioSpurs.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">San Antonio Spurs @ New Orleans Pelicans</sub-title>
-    <desc lang="en">Fresh off a blockbuster trade shaking up the roster, Trey Murphy III and the New Orleans Pelicans look to ignite their season as they defend home court against the surging San Antonio Spurs.</desc>
+    <desc lang="en">The high-flying San Antonio Spurs bring their elite Western Conference dominance into the Smoothie King Center to clash with the desperate New Orleans Pelicans, who are fighting to halt a painful slide.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4782,7 +4708,7 @@
   <programme start="20261221000000 +0000" stop="20261221023000 +0000" channel="NBA-NewOrleansPelicans.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">San Antonio Spurs @ New Orleans Pelicans</sub-title>
-    <desc lang="en">Fresh off a blockbuster trade shaking up the roster, Trey Murphy III and the New Orleans Pelicans look to ignite their season as they defend home court against the surging San Antonio Spurs.</desc>
+    <desc lang="en">The high-flying San Antonio Spurs bring their elite Western Conference dominance into the Smoothie King Center to clash with the desperate New Orleans Pelicans, who are fighting to halt a painful slide.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4817,7 +4743,7 @@
   <programme start="20261221010000 +0000" stop="20261221033000 +0000" channel="NBA-DetroitPistons.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Detroit Pistons @ Boston Celtics</sub-title>
-    <desc lang="en">TD Garden plays host to a high-stakes clash as the Boston Celtics take on the Detroit Pistons in an explosive Eastern Conference showdown. Both powerhouse squads enter the hardwood riding impressive campaigns, setting the stage for an unforgettable battle of elite basketball prowess.</desc>
+    <desc lang="en">Fresh off raising an NBA Cup title, Jayson Tatum and the Boston Celtics return to TD Garden to defend their home court against a surging Detroit Pistons squad.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4852,7 +4778,7 @@
   <programme start="20261221010000 +0000" stop="20261221033000 +0000" channel="NBA-BostonCeltics.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Detroit Pistons @ Boston Celtics</sub-title>
-    <desc lang="en">TD Garden plays host to a high-stakes clash as the Boston Celtics take on the Detroit Pistons in an explosive Eastern Conference showdown. Both powerhouse squads enter the hardwood riding impressive campaigns, setting the stage for an unforgettable battle of elite basketball prowess.</desc>
+    <desc lang="en">Fresh off raising an NBA Cup title, Jayson Tatum and the Boston Celtics return to TD Garden to defend their home court against a surging Detroit Pistons squad.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4887,7 +4813,7 @@
   <programme start="20261221010000 +0000" stop="20261221033000 +0000" channel="NBA-GoldenStateWarriors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Golden State Warriors @ Milwaukee Bucks</sub-title>
-    <desc lang="en">The Golden State Warriors look to ignite their campaign on the road as they clash with the struggling Milwaukee Bucks at Fiserv Forum. Milwaukee desperately searches for a spark to turn around their difficult season against a high-octane Golden State squad hungry for a statement win.</desc>
+    <desc lang="en">The Golden State Warriors hit the road looking to build momentum as they clash with the Milwaukee Bucks at Fiserv Forum. Can the visiting squad capitalize on the struggles of a Milwaukee Bucks team hungry to turn their season around?</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4922,7 +4848,7 @@
   <programme start="20261221010000 +0000" stop="20261221033000 +0000" channel="NBA-MilwaukeeBucks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Golden State Warriors @ Milwaukee Bucks</sub-title>
-    <desc lang="en">The Golden State Warriors look to ignite their campaign on the road as they clash with the struggling Milwaukee Bucks at Fiserv Forum. Milwaukee desperately searches for a spark to turn around their difficult season against a high-octane Golden State squad hungry for a statement win.</desc>
+    <desc lang="en">The Golden State Warriors hit the road looking to build momentum as they clash with the Milwaukee Bucks at Fiserv Forum. Can the visiting squad capitalize on the struggles of a Milwaukee Bucks team hungry to turn their season around?</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4957,7 +4883,7 @@
   <programme start="20261221030000 +0000" stop="20261221053000 +0000" channel="NBA-IndianaPacers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Indiana Pacers @ LA Clippers</sub-title>
-    <desc lang="en">Stumbling after a tough blowout loss to Houston, the LA Clippers look to steady their season as they welcome the Indiana Pacers to the Intuit Dome. Can the desperate hosts protect home court against a gritty Indiana Pacers squad, or will the visitors feast on early-season struggles in Inglewood?</desc>
+    <desc lang="en">The Indiana Pacers hit the road to battle the LA Clippers at the Intuit Dome as both squads look to ignite a spark in the regular season standings.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -4992,7 +4918,7 @@
   <programme start="20261221030000 +0000" stop="20261221053000 +0000" channel="NBA-LAClippers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Indiana Pacers @ LA Clippers</sub-title>
-    <desc lang="en">Stumbling after a tough blowout loss to Houston, the LA Clippers look to steady their season as they welcome the Indiana Pacers to the Intuit Dome. Can the desperate hosts protect home court against a gritty Indiana Pacers squad, or will the visitors feast on early-season struggles in Inglewood?</desc>
+    <desc lang="en">The Indiana Pacers hit the road to battle the LA Clippers at the Intuit Dome as both squads look to ignite a spark in the regular season standings.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5097,7 +5023,7 @@
   <programme start="20261222000000 +0000" stop="20261222023000 +0000" channel="NBA-NewYorkKnicks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">New York Knicks @ Cleveland Cavaliers</sub-title>
-    <desc lang="en">Heavy pressure surrounds the Cleveland Cavaliers as they host the New York Knicks at Rocket Arena for a high-stakes Eastern Conference showdown. The Cleveland Cavaliers look to silence outside noise and rebound against a surging New York Knicks squad eager to climb the standings.</desc>
+    <desc lang="en">Sparks fly on the hardwood as the Cleveland Cavaliers clash with the New York Knicks in a high-stakes showdown at Rocket Arena. Both squads look to silence the doubters and ignite their campaigns with a massive statement victory in this thrilling Eastern Conference battle.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5132,7 +5058,7 @@
   <programme start="20261222000000 +0000" stop="20261222023000 +0000" channel="NBA-ClevelandCavaliers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">New York Knicks @ Cleveland Cavaliers</sub-title>
-    <desc lang="en">Heavy pressure surrounds the Cleveland Cavaliers as they host the New York Knicks at Rocket Arena for a high-stakes Eastern Conference showdown. The Cleveland Cavaliers look to silence outside noise and rebound against a surging New York Knicks squad eager to climb the standings.</desc>
+    <desc lang="en">Sparks fly on the hardwood as the Cleveland Cavaliers clash with the New York Knicks in a high-stakes showdown at Rocket Arena. Both squads look to silence the doubters and ignite their campaigns with a massive statement victory in this thrilling Eastern Conference battle.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5167,7 +5093,7 @@
   <programme start="20261222000000 +0000" stop="20261222023000 +0000" channel="NBA-SacramentoKings.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Sacramento Kings @ Orlando Magic</sub-title>
-    <desc lang="en">Fresh off a stunning comeback victory, the Sacramento Kings look to keep the momentum rolling as they travel to take on the Orlando Magic at the Kia Center in an action-packed cross-conference showdown.</desc>
+    <desc lang="en">The Orlando Magic protect their home court at the Kia Center against the Sacramento Kings in a high-stakes regular season showdown as both squads battle to ignite momentum.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5202,7 +5128,7 @@
   <programme start="20261222000000 +0000" stop="20261222023000 +0000" channel="NBA-OrlandoMagic.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Sacramento Kings @ Orlando Magic</sub-title>
-    <desc lang="en">Fresh off a stunning comeback victory, the Sacramento Kings look to keep the momentum rolling as they travel to take on the Orlando Magic at the Kia Center in an action-packed cross-conference showdown.</desc>
+    <desc lang="en">The Orlando Magic protect their home court at the Kia Center against the Sacramento Kings in a high-stakes regular season showdown as both squads battle to ignite momentum.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5307,7 +5233,7 @@
   <programme start="20261222003000 +0000" stop="20261222030000 +0000" channel="NBA-ChicagoBulls.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Chicago Bulls @ Miami Heat</sub-title>
-    <desc lang="en">Riding a wave of momentum following a dominant surge, the Miami Heat protect their home court against the Chicago Bulls inside the Kaseya Center.</desc>
+    <desc lang="en">Riding a wave of momentum at home, the Miami Heat put their winning streak on the line at Kaseya Center against the Chicago Bulls. Desperate to climb out of the Eastern Conference basement, the Chicago Bulls look to derail Miami in this high-stakes clash.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5342,7 +5268,7 @@
   <programme start="20261222003000 +0000" stop="20261222030000 +0000" channel="NBA-MiamiHeat.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Chicago Bulls @ Miami Heat</sub-title>
-    <desc lang="en">Riding a wave of momentum following a dominant surge, the Miami Heat protect their home court against the Chicago Bulls inside the Kaseya Center.</desc>
+    <desc lang="en">Riding a wave of momentum at home, the Miami Heat put their winning streak on the line at Kaseya Center against the Chicago Bulls. Desperate to climb out of the Eastern Conference basement, the Chicago Bulls look to derail Miami in this high-stakes clash.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5447,7 +5373,7 @@
   <programme start="20261222010000 +0000" stop="20261222033000 +0000" channel="NBA-MemphisGrizzlies.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Memphis Grizzlies @ New Orleans Pelicans</sub-title>
-    <desc lang="en">The Memphis Grizzlies travel to face the New Orleans Pelicans in a high-stakes clash at the Smoothie King Center as trade rumors swirl around star talents. Trey Murphy III looks to step into a massive role for the New Orleans Pelicans as they host a surging Memphis Grizzlies squad.</desc>
+    <desc lang="en">The Memphis Grizzlies roll into town to battle the New Orleans Pelicans in a high-stakes Western Conference showdown at the Smoothie King Center. Desperate to spark a turnaround, the struggling hosts look to defend their home court against a powerhouse Memphis squad.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5482,7 +5408,7 @@
   <programme start="20261222010000 +0000" stop="20261222033000 +0000" channel="NBA-NewOrleansPelicans.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Memphis Grizzlies @ New Orleans Pelicans</sub-title>
-    <desc lang="en">The Memphis Grizzlies travel to face the New Orleans Pelicans in a high-stakes clash at the Smoothie King Center as trade rumors swirl around star talents. Trey Murphy III looks to step into a massive role for the New Orleans Pelicans as they host a surging Memphis Grizzlies squad.</desc>
+    <desc lang="en">The Memphis Grizzlies roll into town to battle the New Orleans Pelicans in a high-stakes Western Conference showdown at the Smoothie King Center. Desperate to spark a turnaround, the struggling hosts look to defend their home court against a powerhouse Memphis squad.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5517,7 +5443,7 @@
   <programme start="20261222010000 +0000" stop="20261222033000 +0000" channel="NBA-MilwaukeeBucks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Milwaukee Bucks @ San Antonio Spurs</sub-title>
-    <desc lang="en">Fresh off an appearance in the NBA Cup Final, the San Antonio Spurs look to continue their dominant run when they host the struggling Milwaukee Bucks at Frost Bank Center.</desc>
+    <desc lang="en">The high-flying San Antonio Spurs return home looking to extend their dominance as they host the struggling Milwaukee Bucks at the Frost Bank Center in a clash of contrasting Western and Eastern Conference fortunes.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5552,7 +5478,7 @@
   <programme start="20261222010000 +0000" stop="20261222033000 +0000" channel="NBA-SanAntonioSpurs.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Milwaukee Bucks @ San Antonio Spurs</sub-title>
-    <desc lang="en">Fresh off an appearance in the NBA Cup Final, the San Antonio Spurs look to continue their dominant run when they host the struggling Milwaukee Bucks at Frost Bank Center.</desc>
+    <desc lang="en">The high-flying San Antonio Spurs return home looking to extend their dominance as they host the struggling Milwaukee Bucks at the Frost Bank Center in a clash of contrasting Western and Eastern Conference fortunes.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5587,7 +5513,7 @@
   <programme start="20261222030000 +0000" stop="20261222053000 +0000" channel="NBA-IndianaPacers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Indiana Pacers @ Los Angeles Lakers</sub-title>
-    <desc lang="en">Reeling from a stunning late-game collapse, the Los Angeles Lakers return home looking to tighten up their execution against the Indiana Pacers. With costly turnovers haunting their recent stretch, Los Angeles must bounce back quickly to protect crypto.com Arena against a hungry Indiana Pacers squad.</desc>
+    <desc lang="en">Fueled by the fresh energy of Luka Doncic and looking to bounce back from a controversial late-game heartbreaker, the Los Angeles Lakers return home to crypto.com Arena to defend their turf against the struggling Indiana Pacers.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5622,7 +5548,7 @@
   <programme start="20261222030000 +0000" stop="20261222053000 +0000" channel="NBA-LosAngelesLakers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Indiana Pacers @ Los Angeles Lakers</sub-title>
-    <desc lang="en">Reeling from a stunning late-game collapse, the Los Angeles Lakers return home looking to tighten up their execution against the Indiana Pacers. With costly turnovers haunting their recent stretch, Los Angeles must bounce back quickly to protect crypto.com Arena against a hungry Indiana Pacers squad.</desc>
+    <desc lang="en">Fueled by the fresh energy of Luka Doncic and looking to bounce back from a controversial late-game heartbreaker, the Los Angeles Lakers return home to crypto.com Arena to defend their turf against the struggling Indiana Pacers.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5657,7 +5583,7 @@
   <programme start="20261222033000 +0000" stop="20261222060000 +0000" channel="NBA-DenverNuggets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Denver Nuggets @ LA Clippers</sub-title>
-    <desc lang="en">The Denver Nuggets head to the Intuit Dome looking to ignite their momentum against the LA Clippers, who are desperate to bounce back and defend their home floor.</desc>
+    <desc lang="en">The Denver Nuggets hit the road looking to spark some momentum as they travel to take on the struggling LA Clippers inside the Intuit Dome. The LA Clippers are eager to turn the page after a tough stretch and defend home court against a formidable Denver Nuggets squad looking to climb the Western Conference ladder.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5692,7 +5618,7 @@
   <programme start="20261222033000 +0000" stop="20261222060000 +0000" channel="NBA-LAClippers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Denver Nuggets @ LA Clippers</sub-title>
-    <desc lang="en">The Denver Nuggets head to the Intuit Dome looking to ignite their momentum against the LA Clippers, who are desperate to bounce back and defend their home floor.</desc>
+    <desc lang="en">The Denver Nuggets hit the road looking to spark some momentum as they travel to take on the struggling LA Clippers inside the Intuit Dome. The LA Clippers are eager to turn the page after a tough stretch and defend home court against a formidable Denver Nuggets squad looking to climb the Western Conference ladder.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5727,7 +5653,7 @@
   <programme start="20261223000000 +0000" stop="20261223023000 +0000" channel="NBA-TorontoRaptors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Toronto Raptors @ Washington Wizards</sub-title>
-    <desc lang="en">Scottie Barnes brings a red-hot scoring stretch into the nation's capital as the Toronto Raptors battle the Washington Wizards in a crucial Eastern Conference showdown at Capital One Arena.</desc>
+    <desc lang="en">The Toronto Raptors look to climb the Eastern Conference standings as they clash with the Washington Wizards in a high-stakes divisional battle at Capital One Arena. Both squads battle for crucial momentum as the regular season heats up in the nation capital.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5762,7 +5688,7 @@
   <programme start="20261223000000 +0000" stop="20261223023000 +0000" channel="NBA-WashingtonWizards.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Toronto Raptors @ Washington Wizards</sub-title>
-    <desc lang="en">Scottie Barnes brings a red-hot scoring stretch into the nation's capital as the Toronto Raptors battle the Washington Wizards in a crucial Eastern Conference showdown at Capital One Arena.</desc>
+    <desc lang="en">The Toronto Raptors look to climb the Eastern Conference standings as they clash with the Washington Wizards in a high-stakes divisional battle at Capital One Arena. Both squads battle for crucial momentum as the regular season heats up in the nation capital.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5797,7 +5723,7 @@
   <programme start="20261223010000 +0000" stop="20261223033000 +0000" channel="NBA-DetroitPistons.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Detroit Pistons @ Oklahoma City Thunder</sub-title>
-    <desc lang="en">Fresh off a dominant rout where Shai Gilgeous-Alexander and Ajay Mitchell each poured in 25 points, the Oklahoma City Thunder look to sustain that explosive momentum. They defend their home court against a resilient Detroit Pistons squad looking to assert its dominance on the road.</desc>
+    <desc lang="en">The Detroit Pistons bring their stellar momentum to the Paycom Center to clash with the Oklahoma City Thunder in a high-stakes cross-conference battle. The surging Detroit Pistons look to impose their will against an Oklahoma City Thunder squad desperate to ignite their home court.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5832,7 +5758,7 @@
   <programme start="20261223010000 +0000" stop="20261223033000 +0000" channel="NBA-OklahomaCityThunder.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Detroit Pistons @ Oklahoma City Thunder</sub-title>
-    <desc lang="en">Fresh off a dominant rout where Shai Gilgeous-Alexander and Ajay Mitchell each poured in 25 points, the Oklahoma City Thunder look to sustain that explosive momentum. They defend their home court against a resilient Detroit Pistons squad looking to assert its dominance on the road.</desc>
+    <desc lang="en">The Detroit Pistons bring their stellar momentum to the Paycom Center to clash with the Oklahoma City Thunder in a high-stakes cross-conference battle. The surging Detroit Pistons look to impose their will against an Oklahoma City Thunder squad desperate to ignite their home court.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5867,7 +5793,7 @@
   <programme start="20261223033000 +0000" stop="20261223060000 +0000" channel="NBA-DallasMavericks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Dallas Mavericks @ Golden State Warriors</sub-title>
-    <desc lang="en">Fresh off an explosive offensive showcase, Stephen Curry and the Golden State Warriors return to the floor to protect their home court against the Dallas Mavericks in a high-octane Western Conference showdown.</desc>
+    <desc lang="en">High-stakes Western Conference drama explodes as the Golden State Warriors host the Dallas Mavericks at Chase Center with both squads deadlocked at 13-10 records. Expect an intense battle for supremacy as these fierce rivals clash on the hardwood in a crucial early-season showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5902,7 +5828,7 @@
   <programme start="20261223033000 +0000" stop="20261223060000 +0000" channel="NBA-GoldenStateWarriors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Dallas Mavericks @ Golden State Warriors</sub-title>
-    <desc lang="en">Fresh off an explosive offensive showcase, Stephen Curry and the Golden State Warriors return to the floor to protect their home court against the Dallas Mavericks in a high-octane Western Conference showdown.</desc>
+    <desc lang="en">High-stakes Western Conference drama explodes as the Golden State Warriors host the Dallas Mavericks at Chase Center with both squads deadlocked at 13-10 records. Expect an intense battle for supremacy as these fierce rivals clash on the hardwood in a crucial early-season showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5937,7 +5863,7 @@
   <programme start="20261224000000 +0000" stop="20261224023000 +0000" channel="NBA-DetroitPistons.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Detroit Pistons @ Atlanta Hawks</sub-title>
-    <desc lang="en">The Detroit Pistons look to keep their momentum rolling on the road as they clash with the Atlanta Hawks inside State Farm Arena for a high-stakes battle between two surging Eastern Conference contenders.</desc>
+    <desc lang="en">Two surging Eastern Conference powerhouses collide at State Farm Arena as the Detroit Pistons battle the Atlanta Hawks in a high-stakes showdown. Expect fireworks as both squads fight for crucial early-season positioning near the top of the conference standings.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -5972,7 +5898,7 @@
   <programme start="20261224000000 +0000" stop="20261224023000 +0000" channel="NBA-AtlantaHawks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Detroit Pistons @ Atlanta Hawks</sub-title>
-    <desc lang="en">The Detroit Pistons look to keep their momentum rolling on the road as they clash with the Atlanta Hawks inside State Farm Arena for a high-stakes battle between two surging Eastern Conference contenders.</desc>
+    <desc lang="en">Two surging Eastern Conference powerhouses collide at State Farm Arena as the Detroit Pistons battle the Atlanta Hawks in a high-stakes showdown. Expect fireworks as both squads fight for crucial early-season positioning near the top of the conference standings.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6007,7 +5933,7 @@
   <programme start="20261224000000 +0000" stop="20261224023000 +0000" channel="NBA-CharlotteHornets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Charlotte Hornets @ Orlando Magic</sub-title>
-    <desc lang="en">Looking to bounce back from a tough loss that snapped their win streak, the Orlando Magic return home to the Kia Center to host the struggling Charlotte Hornets in a high-stakes Eastern Conference showdown.</desc>
+    <desc lang="en">The Orlando Magic look to defend their home court at the Kia Center against the Charlotte Hornets in an electrifying Eastern Conference clash. Will the surging Orlando Magic overpower their opponent, or can the resilient Charlotte Hornets flip the script and secure a crucial road victory?</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6042,7 +5968,7 @@
   <programme start="20261224000000 +0000" stop="20261224023000 +0000" channel="NBA-OrlandoMagic.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Charlotte Hornets @ Orlando Magic</sub-title>
-    <desc lang="en">Looking to bounce back from a tough loss that snapped their win streak, the Orlando Magic return home to the Kia Center to host the struggling Charlotte Hornets in a high-stakes Eastern Conference showdown.</desc>
+    <desc lang="en">The Orlando Magic look to defend their home court at the Kia Center against the Charlotte Hornets in an electrifying Eastern Conference clash. Will the surging Orlando Magic overpower their opponent, or can the resilient Charlotte Hornets flip the script and secure a crucial road victory?</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6077,7 +6003,7 @@
   <programme start="20261224000000 +0000" stop="20261224023000 +0000" channel="NBA-ClevelandCavaliers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Cleveland Cavaliers @ Washington Wizards</sub-title>
-    <desc lang="en">The Cleveland Cavaliers look to silence external critics as they hit the road to battle the Washington Wizards in a high-stakes Eastern Conference clash at Capital One Arena. Both squads are hungry to climb the standings and prove their mettle as the regular season intensifies.</desc>
+    <desc lang="en">The Cleveland Cavaliers travel to the capital to clash with the Washington Wizards in a high-stakes NBA regular season battle as both squads fight to climb above the .500 mark at Capital One Arena.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6112,7 +6038,7 @@
   <programme start="20261224000000 +0000" stop="20261224023000 +0000" channel="NBA-WashingtonWizards.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Cleveland Cavaliers @ Washington Wizards</sub-title>
-    <desc lang="en">The Cleveland Cavaliers look to silence external critics as they hit the road to battle the Washington Wizards in a high-stakes Eastern Conference clash at Capital One Arena. Both squads are hungry to climb the standings and prove their mettle as the regular season intensifies.</desc>
+    <desc lang="en">The Cleveland Cavaliers travel to the capital to clash with the Washington Wizards in a high-stakes NBA regular season battle as both squads fight to climb above the .500 mark at Capital One Arena.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6147,7 +6073,7 @@
   <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-PortlandTrailBlazers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Portland Trail Blazers @ Boston Celtics</sub-title>
-    <desc lang="en">Fresh off high-stakes tournament battles, the Boston Celtics return home to TD Garden to defend their parquet against a surging Portland Trail Blazers squad. Expect fireworks as two of the league's fiercest contenders clash in this thrilling hardwood showdown.</desc>
+    <desc lang="en">Fresh off an electric in-season tournament run, Jayson Tatum and the Boston Celtics return to TD Garden to defend their home court against the surging Portland Trail Blazers in a high-stakes cross-conference clash.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6182,7 +6108,7 @@
   <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-BostonCeltics.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Portland Trail Blazers @ Boston Celtics</sub-title>
-    <desc lang="en">Fresh off high-stakes tournament battles, the Boston Celtics return home to TD Garden to defend their parquet against a surging Portland Trail Blazers squad. Expect fireworks as two of the league's fiercest contenders clash in this thrilling hardwood showdown.</desc>
+    <desc lang="en">Fresh off an electric in-season tournament run, Jayson Tatum and the Boston Celtics return to TD Garden to defend their home court against the surging Portland Trail Blazers in a high-stakes cross-conference clash.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6217,7 +6143,7 @@
   <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-SanAntonioSpurs.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">San Antonio Spurs @ Brooklyn Nets</sub-title>
-    <desc lang="en">The San Antonio Spurs hit the road to battle the Brooklyn Nets in an electric matchup at Barclays Center. The high-flying San Antonio Spurs look to dominate as they clash with a resilient Brooklyn Nets squad looking to make a statement.</desc>
+    <desc lang="en">The surging San Antonio Spurs hit the road to battle the Brooklyn Nets at Barclays Center in a high-octane regular season showdown. Will the powerhouse Western Conference leaders protect their stellar record, or can the resilient Brooklyn Nets pull off a massive upset on their home floor?</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6252,7 +6178,7 @@
   <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-BrooklynNets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">San Antonio Spurs @ Brooklyn Nets</sub-title>
-    <desc lang="en">The San Antonio Spurs hit the road to battle the Brooklyn Nets in an electric matchup at Barclays Center. The high-flying San Antonio Spurs look to dominate as they clash with a resilient Brooklyn Nets squad looking to make a statement.</desc>
+    <desc lang="en">The surging San Antonio Spurs hit the road to battle the Brooklyn Nets at Barclays Center in a high-octane regular season showdown. Will the powerhouse Western Conference leaders protect their stellar record, or can the resilient Brooklyn Nets pull off a massive upset on their home floor?</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6287,7 +6213,7 @@
   <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-ChicagoBulls.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Chicago Bulls @ Miami Heat</sub-title>
-    <desc lang="en">Riding a wave of momentum following a dominant statement victory, the Miami Heat protect their home hardwood against the visiting Chicago Bulls in a high-stakes Eastern Conference clash.</desc>
+    <desc lang="en">Riding a hot home win streak, the Miami Heat defend their turf at Kaseya Center against the surging Chicago Bulls in a high-stakes Eastern Conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6322,7 +6248,7 @@
   <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-MiamiHeat.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Chicago Bulls @ Miami Heat</sub-title>
-    <desc lang="en">Riding a wave of momentum following a dominant statement victory, the Miami Heat protect their home hardwood against the visiting Chicago Bulls in a high-stakes Eastern Conference clash.</desc>
+    <desc lang="en">Riding a hot home win streak, the Miami Heat defend their turf at Kaseya Center against the surging Chicago Bulls in a high-stakes Eastern Conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6357,7 +6283,7 @@
   <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-UtahJazz.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Utah Jazz @ New York Knicks</sub-title>
-    <desc lang="en">The Utah Jazz roll into Madison Square Garden looking to capture momentum after a stunning late-game collapse victory against the Los Angeles Lakers, while the New York Knicks protect home court against tough conference competition.</desc>
+    <desc lang="en">Riding high on a stunning clutch victory, the Utah Jazz roll into Madison Square Garden to battle the New York Knicks in a high-stakes showdown. Can the surging visitors pull off another upset under the bright lights, or will the formidable New York Knicks defend their home court and halt their momentum?</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6392,7 +6318,7 @@
   <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-NewYorkKnicks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Utah Jazz @ New York Knicks</sub-title>
-    <desc lang="en">The Utah Jazz roll into Madison Square Garden looking to capture momentum after a stunning late-game collapse victory against the Los Angeles Lakers, while the New York Knicks protect home court against tough conference competition.</desc>
+    <desc lang="en">Riding high on a stunning clutch victory, the Utah Jazz roll into Madison Square Garden to battle the New York Knicks in a high-stakes showdown. Can the surging visitors pull off another upset under the bright lights, or will the formidable New York Knicks defend their home court and halt their momentum?</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6427,7 +6353,7 @@
   <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-HoustonRockets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Houston Rockets @ Philadelphia 76ers</sub-title>
-    <desc lang="en">An elite heavyweight clash arrives as the Houston Rockets bring a blistering seven-game winning streak into a high-stakes showdown against the Philadelphia 76ers. Led by Kevin Durant and Alperen Sengun, the surging visitors look to conquer hostile territory against the powerhouse Philadelphia 76ers.</desc>
+    <desc lang="en">An explosive interconference showdown erupts as the Houston Rockets clash with the Philadelphia 76ers in a high-voltage battle between two of the league's most elite contenders.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6462,7 +6388,7 @@
   <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-Philadelphia76ers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Houston Rockets @ Philadelphia 76ers</sub-title>
-    <desc lang="en">An elite heavyweight clash arrives as the Houston Rockets bring a blistering seven-game winning streak into a high-stakes showdown against the Philadelphia 76ers. Led by Kevin Durant and Alperen Sengun, the surging visitors look to conquer hostile territory against the powerhouse Philadelphia 76ers.</desc>
+    <desc lang="en">An explosive interconference showdown erupts as the Houston Rockets clash with the Philadelphia 76ers in a high-voltage battle between two of the league's most elite contenders.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6497,7 +6423,7 @@
   <programme start="20261224010000 +0000" stop="20261224033000 +0000" channel="NBA-TorontoRaptors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Toronto Raptors @ Memphis Grizzlies</sub-title>
-    <desc lang="en">Powered by Scottie Barnes and a surging roster, the Toronto Raptors travel to take on the Memphis Grizzlies in a high-stakes cross-conference battle at FedExForum.</desc>
+    <desc lang="en">The Memphis Grizzlies look to defend their home court at FedExForum as they clash with the Toronto Raptors in a high-stakes cross-conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6532,7 +6458,7 @@
   <programme start="20261224010000 +0000" stop="20261224033000 +0000" channel="NBA-MemphisGrizzlies.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Toronto Raptors @ Memphis Grizzlies</sub-title>
-    <desc lang="en">Powered by Scottie Barnes and a surging roster, the Toronto Raptors travel to take on the Memphis Grizzlies in a high-stakes cross-conference battle at FedExForum.</desc>
+    <desc lang="en">The Memphis Grizzlies look to defend their home court at FedExForum as they clash with the Toronto Raptors in a high-stakes cross-conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6637,7 +6563,7 @@
   <programme start="20261224010000 +0000" stop="20261224033000 +0000" channel="NBA-OklahomaCityThunder.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Oklahoma City Thunder @ New Orleans Pelicans</sub-title>
-    <desc lang="en">NBA. Oklahoma City Thunder (12-12) visit New Orleans Pelicans (7-18) at Smoothie King Center in New Orleans, LA.</desc>
+    <desc lang="en">Seeking to reverse a frustrating three-game slide, the New Orleans Pelicans host the Oklahoma City Thunder at the Smoothie King Center as both Western Conference squads battle to ignite their seasons and climb the standings.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6672,7 +6598,7 @@
   <programme start="20261224010000 +0000" stop="20261224033000 +0000" channel="NBA-NewOrleansPelicans.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Oklahoma City Thunder @ New Orleans Pelicans</sub-title>
-    <desc lang="en">NBA. Oklahoma City Thunder (12-12) visit New Orleans Pelicans (7-18) at Smoothie King Center in New Orleans, LA.</desc>
+    <desc lang="en">Seeking to reverse a frustrating three-game slide, the New Orleans Pelicans host the Oklahoma City Thunder at the Smoothie King Center as both Western Conference squads battle to ignite their seasons and climb the standings.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6707,7 +6633,7 @@
   <programme start="20261224020000 +0000" stop="20261224043000 +0000" channel="NBA-IndianaPacers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Indiana Pacers @ Phoenix Suns</sub-title>
-    <desc lang="en">Dejounte Murray and the Phoenix Suns look to bounce back as they host the Indiana Pacers in an explosive cross-conference showdown at Mortgage Matchup Center.</desc>
+    <desc lang="en">Dejounte Murray and the Phoenix Suns look to ignite their season on their home floor as they clash with Pascal Siakam and the Indiana Pacers in a high-stakes cross-conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6742,7 +6668,7 @@
   <programme start="20261224020000 +0000" stop="20261224043000 +0000" channel="NBA-PhoenixSuns.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Indiana Pacers @ Phoenix Suns</sub-title>
-    <desc lang="en">Dejounte Murray and the Phoenix Suns look to bounce back as they host the Indiana Pacers in an explosive cross-conference showdown at Mortgage Matchup Center.</desc>
+    <desc lang="en">Dejounte Murray and the Phoenix Suns look to ignite their season on their home floor as they clash with Pascal Siakam and the Indiana Pacers in a high-stakes cross-conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6777,7 +6703,7 @@
   <programme start="20261224030000 +0000" stop="20261224053000 +0000" channel="NBA-DenverNuggets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Denver Nuggets @ Los Angeles Lakers</sub-title>
-    <desc lang="en">Stumbling following a painful late-game collapse, the Los Angeles Lakers look to steady their elite record when they clash with the surging Denver Nuggets in a high-stakes Western Conference showdown.</desc>
+    <desc lang="en">Fueled by the espresso-gifting camaraderie of superstar guard Luka Doncic, the Los Angeles Lakers look to bounce back from a controversial officiating lapse as they defend crypto.com Arena against a surging Denver Nuggets squad.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6812,7 +6738,7 @@
   <programme start="20261224030000 +0000" stop="20261224053000 +0000" channel="NBA-LosAngelesLakers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Denver Nuggets @ Los Angeles Lakers</sub-title>
-    <desc lang="en">Stumbling following a painful late-game collapse, the Los Angeles Lakers look to steady their elite record when they clash with the surging Denver Nuggets in a high-stakes Western Conference showdown.</desc>
+    <desc lang="en">Fueled by the espresso-gifting camaraderie of superstar guard Luka Doncic, the Los Angeles Lakers look to bounce back from a controversial officiating lapse as they defend crypto.com Arena against a surging Denver Nuggets squad.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6847,7 +6773,7 @@
   <programme start="20261224030000 +0000" stop="20261224053000 +0000" channel="NBA-DallasMavericks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Dallas Mavericks @ Sacramento Kings</sub-title>
-    <desc lang="en">Fresh off a stunning comeback victory, Darius Acuff Jr. and the Sacramento Kings look to ride that momentum when they host the Dallas Mavericks at Golden 1 Center.</desc>
+    <desc lang="en">The struggling Sacramento Kings host the Dallas Mavericks at Golden 1 Center as desperate home side looks to ignite a turnaround against a formidable Dallas squad.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6882,7 +6808,7 @@
   <programme start="20261224030000 +0000" stop="20261224053000 +0000" channel="NBA-SacramentoKings.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Dallas Mavericks @ Sacramento Kings</sub-title>
-    <desc lang="en">Fresh off a stunning comeback victory, Darius Acuff Jr. and the Sacramento Kings look to ride that momentum when they host the Dallas Mavericks at Golden 1 Center.</desc>
+    <desc lang="en">The struggling Sacramento Kings host the Dallas Mavericks at Golden 1 Center as desperate home side looks to ignite a turnaround against a formidable Dallas squad.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6917,7 +6843,7 @@
   <programme start="20261224033000 +0000" stop="20261224060000 +0000" channel="NBA-GoldenStateWarriors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Golden State Warriors @ LA Clippers</sub-title>
-    <desc lang="en">The Golden State Warriors travel to the Intuit Dome to battle the LA Clippers in a high-intensity Pacific Division matchup. Desperate to climb the Western Conference standings, the struggling LA Clippers must regroup and defend their home court against a formidable Golden State Warriors squad eager to make a statement.</desc>
+    <desc lang="en">The struggling LA Clippers host the Golden State Warriors at the Intuit Dome as both Western Conference squads look to ignite their seasons with a crucial victory.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6952,7 +6878,7 @@
   <programme start="20261224033000 +0000" stop="20261224060000 +0000" channel="NBA-LAClippers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Golden State Warriors @ LA Clippers</sub-title>
-    <desc lang="en">The Golden State Warriors travel to the Intuit Dome to battle the LA Clippers in a high-intensity Pacific Division matchup. Desperate to climb the Western Conference standings, the struggling LA Clippers must regroup and defend their home court against a formidable Golden State Warriors squad eager to make a statement.</desc>
+    <desc lang="en">The struggling LA Clippers host the Golden State Warriors at the Intuit Dome as both Western Conference squads look to ignite their seasons with a crucial victory.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -6987,7 +6913,7 @@
   <programme start="20261225170000 +0000" stop="20261225193000 +0000" channel="NBA-SanAntonioSpurs.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">San Antonio Spurs @ New York Knicks</sub-title>
-    <desc lang="en">The surging San Antonio Spurs roll into Madison Square Garden to face the New York Knicks as the visitors look to capture momentum on the heels of their stellar NBA Cup Final run.</desc>
+    <desc lang="en">The high-flying San Antonio Spurs bring their elite Western Conference dominance into Madison Square Garden to battle the New York Knicks in a marquee cross-conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -7022,7 +6948,7 @@
   <programme start="20261225170000 +0000" stop="20261225193000 +0000" channel="NBA-NewYorkKnicks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">San Antonio Spurs @ New York Knicks</sub-title>
-    <desc lang="en">The surging San Antonio Spurs roll into Madison Square Garden to face the New York Knicks as the visitors look to capture momentum on the heels of their stellar NBA Cup Final run.</desc>
+    <desc lang="en">The high-flying San Antonio Spurs bring their elite Western Conference dominance into Madison Square Garden to battle the New York Knicks in a marquee cross-conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -7057,7 +6983,7 @@
   <programme start="20261225193000 +0000" stop="20261225220000 +0000" channel="NBA-MiamiHeat.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Miami Heat @ Boston Celtics</sub-title>
-    <desc lang="en">An Eastern Conference heavyweight clash ignites TD Garden as the Boston Celtics defend home court against the Miami Heat in a high-stakes regular season battle. Both elite squads collide with momentum on the line as they jockey for prime positioning in a fiercely competitive playoff landscape.</desc>
+    <desc lang="en">Fresh off a stunning tournament title run, the Boston Celtics bring their newly minted championship pedigree back to TD Garden to defend their turf against the Miami Heat in an intense Eastern Conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -7092,7 +7018,7 @@
   <programme start="20261225193000 +0000" stop="20261225220000 +0000" channel="NBA-BostonCeltics.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Miami Heat @ Boston Celtics</sub-title>
-    <desc lang="en">An Eastern Conference heavyweight clash ignites TD Garden as the Boston Celtics defend home court against the Miami Heat in a high-stakes regular season battle. Both elite squads collide with momentum on the line as they jockey for prime positioning in a fiercely competitive playoff landscape.</desc>
+    <desc lang="en">Fresh off a stunning tournament title run, the Boston Celtics bring their newly minted championship pedigree back to TD Garden to defend their turf against the Miami Heat in an intense Eastern Conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -7127,7 +7053,7 @@
   <programme start="20261225220000 +0000" stop="20261226003000 +0000" channel="NBA-Philadelphia76ers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Philadelphia 76ers @ Los Angeles Lakers</sub-title>
-    <desc lang="en">The Los Angeles Lakers look to rebound from a stinging late-game collapse as they host the Philadelphia 76ers at crypto.com Arena in a high-stakes heavyweight showdown. Two elite contenders collide in Hollywood as the Philadelphia 76ers bring their top-tier Eastern Conference momentum into enemy territory against the Los Angeles Lakers.</desc>
+    <desc lang="en">Fresh off a stunning wave of espresso gifts from superstar guard Luka Doncic, the Los Angeles Lakers look to bounce back at crypto.com Arena against the Philadelphia 76ers in a high-stakes heavyweight showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -7162,7 +7088,7 @@
   <programme start="20261225220000 +0000" stop="20261226003000 +0000" channel="NBA-LosAngelesLakers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Philadelphia 76ers @ Los Angeles Lakers</sub-title>
-    <desc lang="en">The Los Angeles Lakers look to rebound from a stinging late-game collapse as they host the Philadelphia 76ers at crypto.com Arena in a high-stakes heavyweight showdown. Two elite contenders collide in Hollywood as the Philadelphia 76ers bring their top-tier Eastern Conference momentum into enemy territory against the Los Angeles Lakers.</desc>
+    <desc lang="en">Fresh off a stunning wave of espresso gifts from superstar guard Luka Doncic, the Los Angeles Lakers look to bounce back at crypto.com Arena against the Philadelphia 76ers in a high-stakes heavyweight showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -7174,6 +7100,286 @@
     <keyword lang="en">Los Angeles Lakers</keyword>
     <keyword lang="en">crypto.com Arena</keyword>
     <keyword lang="en">Los Angeles</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226033000 +0000" channel="NBA-OklahomaCityThunder.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Oklahoma City Thunder @ Minnesota Timberwolves</sub-title>
+    <desc lang="en">The Oklahoma City Thunder travel to the Target Center looking to make a statement against the formidable Minnesota Timberwolves squad. High-flying Western Conference drama takes center stage as these two fierce teams clash on the hardwood in an explosive battle.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Oklahoma City Thunder</keyword>
+    <keyword lang="en">Minnesota Timberwolves</keyword>
+    <keyword lang="en">Target Center</keyword>
+    <keyword lang="en">Minneapolis</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226033000 +0000" channel="NBA-MinnesotaTimberwolves.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Oklahoma City Thunder @ Minnesota Timberwolves</sub-title>
+    <desc lang="en">The Oklahoma City Thunder travel to the Target Center looking to make a statement against the formidable Minnesota Timberwolves squad. High-flying Western Conference drama takes center stage as these two fierce teams clash on the hardwood in an explosive battle.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Oklahoma City Thunder</keyword>
+    <keyword lang="en">Minnesota Timberwolves</keyword>
+    <keyword lang="en">Target Center</keyword>
+    <keyword lang="en">Minneapolis</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261226060000 +0000" channel="NBA-DenverNuggets.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Denver Nuggets @ Golden State Warriors</sub-title>
+    <desc lang="en">The Golden State Warriors host the Denver Nuggets at Chase Center as both Western Conference contenders battle to surge up the standings and stake their claim among the league elite. Expect an explosive clash of high-powered offenses in this high-stakes showdown.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Denver Nuggets</keyword>
+    <keyword lang="en">Golden State Warriors</keyword>
+    <keyword lang="en">Chase Center</keyword>
+    <keyword lang="en">San Francisco</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261226033000 +0000" stop="20261226060000 +0000" channel="NBA-GoldenStateWarriors.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Denver Nuggets @ Golden State Warriors</sub-title>
+    <desc lang="en">The Golden State Warriors host the Denver Nuggets at Chase Center as both Western Conference contenders battle to surge up the standings and stake their claim among the league elite. Expect an explosive clash of high-powered offenses in this high-stakes showdown.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Denver Nuggets</keyword>
+    <keyword lang="en">Golden State Warriors</keyword>
+    <keyword lang="en">Chase Center</keyword>
+    <keyword lang="en">San Francisco</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226203000 +0000" channel="NBA-PortlandTrailBlazers.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Portland Trail Blazers @ Washington Wizards</sub-title>
+    <desc lang="en">The Washington Wizards protect home court at Capital One Arena against the surging Portland Trail Blazers in an electrifying cross-conference NBA showdown.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Portland Trail Blazers</keyword>
+    <keyword lang="en">Washington Wizards</keyword>
+    <keyword lang="en">Capital One Arena</keyword>
+    <keyword lang="en">Washington</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261226180000 +0000" stop="20261226203000 +0000" channel="NBA-WashingtonWizards.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Portland Trail Blazers @ Washington Wizards</sub-title>
+    <desc lang="en">The Washington Wizards protect home court at Capital One Arena against the surging Portland Trail Blazers in an electrifying cross-conference NBA showdown.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Portland Trail Blazers</keyword>
+    <keyword lang="en">Washington Wizards</keyword>
+    <keyword lang="en">Capital One Arena</keyword>
+    <keyword lang="en">Washington</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261226203000 +0000" stop="20261226230000 +0000" channel="NBA-CharlotteHornets.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Charlotte Hornets @ Atlanta Hawks</sub-title>
+    <desc lang="en">The high-flying Atlanta Hawks protect their home floor at State Farm Arena as they welcome the struggling Charlotte Hornets for a pivotal Eastern Conference showdown.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Charlotte Hornets</keyword>
+    <keyword lang="en">Atlanta Hawks</keyword>
+    <keyword lang="en">State Farm Arena</keyword>
+    <keyword lang="en">Atlanta</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261226203000 +0000" stop="20261226230000 +0000" channel="NBA-AtlantaHawks.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Charlotte Hornets @ Atlanta Hawks</sub-title>
+    <desc lang="en">The high-flying Atlanta Hawks protect their home floor at State Farm Arena as they welcome the struggling Charlotte Hornets for a pivotal Eastern Conference showdown.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Charlotte Hornets</keyword>
+    <keyword lang="en">Atlanta Hawks</keyword>
+    <keyword lang="en">State Farm Arena</keyword>
+    <keyword lang="en">Atlanta</keyword>
     <language>English</language>
     <length units="minutes">150</length>
     <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
